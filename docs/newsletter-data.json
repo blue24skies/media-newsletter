@@ -1,125 +1,104 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "articles": [
         {
           "source": "DWDL",
-          "title": "Genre-Trends: Weniger Weltuntergang, deutlich mehr Romantik",
-          "link": "https://www.dwdl.de/nachrichten/108785/genretrends_weniger_weltuntergang_deutlich_mehr_romantik/",
-          "summary": "Laut einer Parrot-Analytics-Präsentation auf der Content London hat sich die Serien-Nachfrage seit 2024 deutlich verschoben: Der Anteil „dark and gritty“-Stoffe fiel von 25,2 auf 13,4 Prozent, während warmherzige Erzählungen von 9,9 auf 18,9 Prozent stiegen. Beim Genre verzeichnete „Romantik & Sehnsucht“ mit einem Plus von 9,7 Prozentpunkten (auf 22,6 Prozent) den stärksten Zuwachs, während Geschichten über Überleben und Zusammenbruch um 14,3 Punkte einbrachen. Die Erhebung basiert auf gewichteten Signalen wie Streamingnutzung, Suchanfragen und Social-Media-Interaktionen.",
+          "title": "Prime Video dominiert die Streaming-Charts im November",
+          "link": "https://www.dwdl.de/zahlenzentrale/108818/prime_video_dominiert_die_streamingcharts_im_november/",
+          "summary": "Prime Video führte im November die AGF-Streaming-Charts an, angetrieben vor allem durch die exklusiv übertragenen Champions-League-Spiele, die sich als größte Streaming-Hits des Monats erwiesen. Zusätzlich sicherte sich die Eigenproduktion „Der Herr der Ringe: Die Ringe der Macht“ eine Spitzenposition und untermauerte damit die Dominanz des Anbieters im Streaming-Markt.",
+          "score": 10
+        },
+        {
+          "source": "DWDL",
+          "title": "Mit Heidi Klum: Netflix adaptiert \"Got Talent\" in Deutschland neu",
+          "link": "https://www.dwdl.de/nachrichten/108811/mit_heidi_klum_netflix_adaptiert_got_talent_in_deutschland_neu_/",
+          "summary": "Netflix bringt 2027 eine neue deutsche Adaption des Castingformats \"Got Talent\" an den Start, produziert von der UFA. Als prominente Besetzung ist Heidi Klum an Bord, die mit dem Format bereits bestens vertraut ist.",
           "score": 8
         },
         {
           "source": "DWDL",
-          "title": "HBO Max verrät genaue Startzeit seiner Harry-Potter-Serie",
-          "link": "https://www.dwdl.de/nachrichten/108791/hbo_max_verraet_genaue_startzeit_seiner_harrypotterserie/",
-          "summary": "HBO Max startet seine neue Harry-Potter-Serie \"Harry Potter und der Stein der Weisen\" am 25. Dezember 2026 mit einer Doppelfolge ab 9:00 Uhr in der DACH-Region, gefolgt von wöchentlichen Episoden ab dem 4. Januar (jeweils montags um 2:00 Uhr). Begleitet wird der Start von der globalen Kampagne \"25 Days of Hogwarts\"; die Serie mit Dominic McLaughlin in der Hauptrolle sowie John Lithgow, Paapa Essiedu und Nick Frost ist bereits für eine zweite Staffel verlängert.",
+          "title": "Spiegel TV Studios schließt eigene Postproduktion",
+          "link": "https://www.dwdl.de/nachrichten/108805/spiegel_tv_studios_schliesst_eigene_postproduktion/",
+          "summary": "Spiegel TV Studios stellt im kommenden Jahr die eigene TV-Postproduktion ein und vergibt diese künftig an externe Partner, da der Betrieb aufgrund veränderter Marktbedingungen und sinkender Nachfrage nicht mehr wirtschaftlich ist. Von der Schließung sind 28 Mitarbeitende betroffen.",
           "score": 8
         },
         {
           "source": "DWDL",
-          "title": "Samsung TV Plus bekommt neue Europa-Chefin",
-          "link": "https://www.dwdl.de/nachrichten/108788/samsung_tv_plus_bekommt_neue_europachefin_/",
-          "summary": "Brigitte Slattery wurde zum Head of Samsung TV Plus EMEA ernannt und verantwortet von London aus künftig 19 Märkte in Europa, dem Nahen Osten und Afrika. Sie folgt auf Gus Grimaldi, der zu CNBC bei Versant Media wechselte, und soll den Ausbau des werbefinanzierten Streaming-Angebots vorantreiben. Zuvor hatte Slattery das APAC-Geschäft von Samsung TV Plus geleitet, wo sie die Zahl der Kanäle auf knapp 1.000 verdreifachte und Partnerschaften mit Studios wie BBC Studios, NBCUniversal und Amazon MGM Studios aufbaute.",
-          "score": 7
-        },
-        {
-          "source": "DWDL",
-          "title": "Nach Peak TV wächst das Geschäft mit fertigen Programmen",
-          "link": "https://www.dwdl.de/nachrichten/108783/nach_peak_tv_waechst_das_geschaeft_mit_fertigen_programmen/",
-          "summary": "Laut Ampere Analysis liegt die Zahl fiktionaler Auftragsproduktionen seit dem Peak-TV-Rekordjahr 2022 konstant rund 25 Prozent unter dem Höchststand, während bei stagnierenden Programmausgaben der Einkauf fertiger Programme weiter steigt – eine Chance für Produzenten und Vertriebe. Kürzere Auswertungsfenster außerhalb des klassischen Fernsehens, komplexeres Windowing und die Tendenz der Streamer zu erprobten Formaten statt teurer Neubeauftragungen dürften 2027/2028 eine Renaissance des Distributionsmarktes antreiben. Asien entwickelt sich dabei als einzige Wachstumsregion zugleich zum bedeutenderen Programm-Exporteur.",
+          "title": "Studios auf Stoffsuche zwischen Romance und Cosy Crime",
+          "link": "https://www.dwdl.de/nachrichten/108790/studios_auf_stoffsuche_zwischen_romance_und_cosy_crime/",
+          "summary": "Bei der Content London diskutierten führende Produktionsstudios wie Fremantle, Fifth Season, ITV Studios und Studio TF1 America über aktuelle Investitionsschwerpunkte und gefragte Programmformate. Im Fokus stehen dabei insbesondere die Genres Romance und Cosy Crime, die derzeit eine hohe Nachfrage im Markt verzeichnen.",
           "score": 9
         },
         {
           "source": "DWDL",
-          "title": "SWR startet noch vor Weihnachten Buch-Format auf Twitch",
-          "link": "https://www.dwdl.de/nachrichten/108780/swr_startet_noch_vor_weihnachten_buchformat_auf_twitch/",
-          "summary": "Der SWR startet am 17. Dezember mit \"Regal oder Egal – Dein Buchclub\" ein interaktives Buch-Format auf dem Twitch-Kanal der ARD, bei dem die Community per Chat über die besprochenen Titel entscheidet und monatlich insgesamt sechs Livestreams geplant sind. Gehostet wird das Format von Booktokerin und Autorin Josi Wismar, Content Creatorin Tessa Gäbler sowie SWR-Redakteur Philipp Röding; den Auftakt macht der Genre-Mix \"Dungeon Crawler Carl\" von Matt Dinniman. Das Format reagiert auf die aktuelle Popularität von Buchclubs, die auch von Prominenten wie Dua Lipa oder Reese Witherspoon bespielt werden.",
-          "score": 7
-        },
-        {
-          "source": "DWDL",
-          "title": "Rose d'Or für \"Terrain\": Jubel bei Roses are Blue und ZDF",
-          "link": "https://www.dwdl.de/nachrichten/108773/rose_dor_fuer_terrain_jubel_bei_roses_are_blue_und_zdf/",
-          "summary": "Die Adventure-Reality „Terrain – Battle of the Flags“ von Roses Are Blue für das ZDF wurde bei der 65. Verleihung der Rose d'Or in London mit der Goldenen Rose in der Kategorie Multiplatform Series ausgezeichnet. Die internationale Jury würdigte das von Torge Oelrich (Freshtorge) als Host und Mitentwickler geprägte Format, das erst im Herbst online und bei ZDFneo startete, als herausragendes Beispiel für innovatives plattformübergreifendes Storytelling. Zudem erhielt der Belgier Bart K. den Preis als Emerging Talent, womit das ZDF gleich doppelt am Erfolg des Abends beteiligt war.",
-          "score": 7
-        },
-        {
-          "source": "DWDL",
-          "title": "Frauen-Bundesliga bleibt bei MagentaSport, RTL neu dabei",
-          "link": "https://www.dwdl.de/nachrichten/108771/frauenbundesliga_bleibt_bei_magentasport_rtl_neu_dabei/",
-          "summary": "Die Medienrechte der ab Sommer 2027 vom DFB unabhängigen Frauen-Bundesliga wurden neu vergeben: Die Deutsche Telekom sichert sich erneut die Pay-TV-Exklusivrechte für alle 182 Ligaspiele plus Supercup bei MagentaSport bis 2029/30, während DAZN als Partner wegfällt. Im Free-TV löst RTL die bisherigen Partner Sport1, ARD und ZDF ab und überträgt künftig sieben Spiele pro Saison, darunter Supercup und Saisoneröffnung. Zudem bleibt der bisherige Wettbewerbsmodus ohne Playoffs und Relegation bestehen.",
-          "score": 7
-        },
-        {
-          "source": "DWDL",
-          "title": "\"Back for more\": ZDF findet Termin für neue Boyband-Serie",
-          "link": "https://www.dwdl.de/nachrichten/108765/back_for_more_zdf_findet_termin_fuer_neue_boybandserie/",
-          "summary": "Das ZDF startet die sechsteilige Boyband-Comedy-Serie \"Back for more\" (ehemals \"The Comeback\") ab dem 22. Januar in der Mediathek sowie ab dem 4. Februar wöchentlich donnerstags im Doppelpack bei ZDFneo. Die Serie erzählt vom Comeback-Versuch der fiktiven Band RISE, deren vier gealterte Mitglieder von Tim Sander, Daniel Sträßer, Eidin Jalali und Tristan Seith gespielt werden, ergänzt durch zahlreiche prominente Gastauftritte wie Detlef Soost und Sandy Mölling.",
+          "title": "\"The Darkness\": ARD startet mit Bestseller-Verfilmung ins Jahr",
+          "link": "https://www.dwdl.de/nachrichten/108802/the_darkness_ard_startet_mit_bestsellerverfilmung_ins_jahr/",
+          "summary": "Die ARD startet mit der Nordic-Noir-Serie \"The Darkness – Tod im Eis\", einer internationalen Koproduktion und Bestseller-Verfilmung, ins neue Jahr. Die Serie wird direkt zum Jahresbeginn in der ARD-Mediathek verfügbar sein.",
           "score": 7
         },
         {
           "source": "meedia",
-          "title": "die Marktanteile von 115 Sendern TV-Monat November: Super RTL dank Weihnachtsfilmen größter...",
-          "link": "https://meedia.de/news/beitrag/25562-tv-monat-november-super-rtl-dank-weihnachtsfilmen-groesster-aufsteiger.html",
-          "summary": "Im November profitierte Super RTL massiv von Weihnachtsfilmen in der Prime Time, verdoppelte seinen Marktanteil im Gesamtpublikum und schaffte bei den 14- bis 49-Jährigen den Sprung in die Top Ten; auch ProSieben konnte deutlich zulegen. Marktführer blieb trotz Verlusten das ZDF mit 14,6 Prozent vor dem Ersten (12,6 Prozent) und RTL als stärkstem Privatsender mit 7,3 Prozent, während ZDF und Sat.1 zu den Verlierern des Monats zählten.",
+          "title": "Netflix holt \"Das Supertalent\" nach Deutschland Heidi Klum geht schon wieder fremd Heidi Klum, eigentlich mit “GNTM” ja eine der wichtigsten ProSieben-Protagonistinnen, kehrt zu ihren Show-Wurzeln zurück",
+          "link": "https://meedia.de/news/beitrag/25574-heidi-klum-geht-schon-wieder-fremd.html",
+          "summary": "Netflix plant für 2027 eine deutsche Neuauflage des Castingshow-Formats „Got Talent“ (ehemals „Das Supertalent“), die von UFA Show & Factual produziert werden soll – mit Heidi Klum als international bekanntem Gesicht. Für den Streamingdienst bedeutet dies einen Vorstoß ins Showformat-Geschäft, während RTL, wo das Format zuletzt 2023 lief, und ProSieben (Klums GNTM-Heimat) leer ausgehen. Klum, die bereits elf Staffeln bei „America’s Got Talent“ in der Jury saß, setzt damit ihren Plattformwechsel fort.",
           "score": 7
         },
         {
           "source": "meedia",
-          "title": "Radikale Neupositionierung \"Für deutlich mehr Werbekunden relevant\": Wie Conny Roll-Oppitz Disney...",
-          "link": "https://meedia.de/news/beitrag/25558-quot-fuer-deutlich-mehr-werbekunden-relevant-quot-wie-conny-roll-oppitz-disney-tv-befluegeln-moechte.html",
-          "summary": "Disney positioniert zum 1. Dezember den Disney Channel zu \"Disney TV\" um und erweitert das bislang kinder- und familienfokussierte Programm gezielt um erwachsenere Inhalte wie Drama-, Comedy-, Action- und Crime-Serien sowie Marvel-Highlights, während Kinder- und Familienformate feste Sendeplätze behalten. Marketing- und Programming-Direktorin Conny Roll-Oppitz erhofft sich durch die breitere Zielgruppenansprache eine höhere Relevanz für Werbekunden und will den linearen Free-TV-Sender zugleich als Schaufenster für den Streamingdienst etablieren.",
+          "title": "TV-Quoten & Streaming-Charts \"Joko & Klaas gegen ProSieben\" fällt auf Allzeit-Tief Der...",
+          "link": "https://meedia.de/news/beitrag/25572-quot-joko-amp-klaas-gegen-prosieben-quot-faellt-auf-allzeit-tief.html",
+          "summary": "Die ProSieben-Show \"Joko & Klaas gegen ProSieben\" erreichte die niedrigste Zuschauerzahl ihrer Geschichte, während das DFB-Pokal-Achtelfinale zwischen Eintracht Frankfurt und Borussia Dortmund mit 4,40 Millionen Zuschauern (20,8 Prozent Marktanteil) den Prime-Time-Erfolg des Abends im Ersten darstellte. Als stärkster TV-Konkurrent zum Fußball behauptete sich RTLs \"Bauer sucht Frau\", während die 20-Uhr-\"Tagesschau\" mit 4,68 Millionen Zuschauern den Tagessieg holte.",
           "score": 8
         },
         {
           "source": "meedia",
-          "title": "Mehr Freiheit im Free-TV? RTL-Chef Stephan Schmitter fordert Abschaffung der Werbezeitgrenzen...",
-          "link": "https://meedia.de/news/beitrag/25561-rtl-chef-stephan-schmitter-fordert-abschaffung-der-werbezeitgrenzen.html",
-          "summary": "RTL-Deutschland-Chef Stephan Schmitter fordert im „Handelsblatt“ die europaweite Abschaffung der Werbezeitobergrenze im linearen TV, um ein „Level Playing Field“ gegenüber international agierenden Streamingplattformen herzustellen, die kaum vergleichbaren Einschränkungen unterliegen. Er verlangt zudem binnen zwölf Monaten einen neuen Medienstaatsvertrag mit konkreten Entlastungen – etwa bei Fensterregelungen und der abendlichen Werbesonderbeschränkung – und warnt andernfalls vor einem „bösen Erwachen“ der Medienhäuser. Parallel verteidigt Schmitter den Stellenabbau im Rahmen der Neuaufstellung von RTL und Sky; RTL+ soll noch im D",
+          "title": "Großer Anbieter von FAST-Channels Brigitte Slattery ist Head of Samsung TV Plus in der EMEA-Region...",
+          "link": "https://meedia.de/news/beitrag/25568-brigitte-slattery-ist-head-of-samsung-tv-plus-in-der-emea-region.html",
+          "summary": "Samsung TV Plus hat Brigitte Slattery zur Head of EMEA ernannt, die von London aus 19 Märkte verantwortet und das FAST-Channel-Geschäft ausbauen soll. In ihrer vorherigen Rolle als APAC-Chefin verdreifachte sie die Kanalanzahl auf knapp 1.000 und schloss Deals mit Studios wie BBC Studios, NBCUniversal und Sony Pictures Television. Der werbefinanzierte Streamingdienst, der aktuell knapp 5.000 Kanäle in 30 Ländern bietet, will sein Content-Angebot in der EMEA-Region mit internationalen und lokalen Inhalten deutlich erweitern.",
+          "score": 7
+        },
+        {
+          "source": "Guardian Media",
+          "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+          "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "summary": "Chinas staatliche Rundfunkaufsicht hat neue Maßnahmen erlassen, um „vulgäre\" und „homogene\" Mikrodrama-Inhalte auf Streaming-Plattformen einzudämmen. Im Visier stehen dabei formelhafte Erzählmuster wie dominante CEO-Figuren und Zeitreise-Narrative, die als übermäßig standardisiert gelten.",
+          "score": 7
+        },
+        {
+          "source": "Guardian Media",
+          "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
+          "link": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
+          "summary": "Elstree Studios, Produktionsstandort von Star Wars, EastEnders und Strictly Come Dancing, warnt vor einer möglichen Schließung, sollte der Bau eines benachbarten 14-stöckigen Wohnhochhauses genehmigt werden. Das geplante Projekt würde direkt an das Studiogelände angrenzen und dessen Betrieb gefährden.",
           "score": 8
         },
         {
           "source": "Deadline",
-          "title": "‘South Park’ Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped",
-          "link": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/",
-          "summary": "Nach der 110-Milliarden-Dollar-Übernahme von Warner Bros. Discovery durch Paramount kehren alle 29 Staffeln von „South Park“ ab dem 2. Dezember auf HBO Max zurück, während die Serie weiterhin auf Paramount+ verfügbar bleibt. Zugleich erhält HBO Max auch die exklusiv für Paramount+ produzierten Streaming-Specials, die 2023 eine 200-Millionen-Dollar-Klage von WBD wegen Vertragsbruchs auslösten – diese wurde nun fallengelassen. Der Schritt gilt als erste programmatische Synergie der fusionierten Plattformen, die Anfang 2027 zunächst als Bundle starten und später vollständig zusammengelegt werden sollen.",
-          "score": 8
-        },
-        {
-          "source": "Deadline",
-          "title": "Skydance DTC Communications Chief Jeff Cusson Unveils Leadership Team, Six Executives To Depart",
-          "link": "https://deadline.com/2026/12/skydance-jeff-cusson-communications-dtc-leadership-layoffs-1237235503/",
-          "summary": "Jeff Cusson, EVP und Head of Communications bei Skydance DTC, hat im Zuge der 110-Milliarden-Dollar-Übernahme von Warner Bros. Discovery durch Paramount sein Führungsteam aufgestellt, das überwiegend aus HBO/HBO-Max-Führungskräften besteht. Die Reorganisation führt zum Abgang von sechs Kommunikations-Executives, fünf davon von der Paramount-Seite. Cusson, der wie die DTC-Co-Chairs Casey Bloys und JB Perrette von WBD kommt, verantwortet künftig die zusammengelegte Kommunikation für HBO Max und Paramount+ sowohl in den USA als auch international.",
+          "title": "Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief",
+          "link": "https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361/",
+          "summary": "Oliver Rawlins, langjähriger VP of Communications für die EMEA-Region, hat Netflix nach über sieben Jahren verlassen – sein Abgang steht nicht im Zusammenhang mit der jüngsten 6%-Entlassungswelle unter Co-CEO Ted Sarandos. Übergangsweise übernimmt Ruth Settle (VP Communications UK & Irland) die Leitung des Teams, bis ein Nachfolger benannt wird; damit vervollständigt Chief Communications Officer Dani Dudeck ihren personellen Umbau der regionalen Kommunikationsführung. Während seiner Amtszeit verantwortete Rawlins unter anderem Kampagnen für „Adolescence“, „Lupin“ und „Im Westen nichts Neues“, den TF1-Deal in Frankreich sowie zeitwe",
           "score": 7
         },
         {
           "source": "Deadline",
-          "title": "Doc Talk Podcast: ‘Frontline’ Chief Raney Aronson-Rath On Oscar Contender ‘One In A Million’ And Turning PBS Series Into YouTube Juggernaut",
-          "link": "https://deadline.com/2026/12/frontline-raney-aronson-rath-one-in-a-million-documentary-1237237880/",
-          "summary": "Frontline hat mit dem Oscar-Anwärter „One in a Million\" erstmals eine Kinodokumentation vorab kostenlos auf YouTube veröffentlicht – noch vor der TV-Premiere auf PBS (geplant für Anfang 2027). Der von Itab Azzam und Jack MacInnes inszenierte Film über ein syrisches Flüchtlingsmädchen in Deutschland gewann bereits zwei Sundance-Preise und steht für den Best-Director-Award der IDA Documentary Awards. Im Deadline-Podcast erläutert Frontline-Chefin Raney Aronson-Rath die seit Jahren erfolgreiche Digital-Strategie der mit 113 Emmys ausgezeichneten Dokureihe.",
+          "title": "BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called “Netflix Tax”",
+          "link": "https://deadline.com/2026/12/bbc-licence-fee-slashed-netflix-tax-1237239354/",
+          "summary": "Die britische Regierung erwägt, die BBC-Rundfunkgebühr um 17% von £180 auf £150 zu senken, um die geplante Ausweitung der Gebühr auf On-Demand-Streamingdienste wie Netflix (die sogenannte \"Netflix-Steuer\") politisch akzeptabler zu machen. Eine YouGov-Umfrage ergab, dass 69% der britischen Bevölkerung diese Erweiterung als \"unfair\" einstufen, weshalb Minister nun über eine Kompensation durch Gebührensenkung nachdenken. Durch die breitere Erfassung zahlungspflichtiger Haushalte soll die niedrigere Gebühr die Einnahmen der BBC stabil halten, wobei die formalen Finanzierungspläne bereits in der kommenden Woche veröffentlicht werden könnten.",
           "score": 9
         },
         {
-          "source": "Variety",
-          "title": "CJ ENM, Singapore Unveil $38 Million TV Pact, New Post-Production Grant as Asia TV Forum Opens",
-          "link": "https://variety.com/2026/tv/markets-festivals/cj-enm-singapore-38-million-pact-asia-tv-forum-1236961710/",
-          "summary": "CJ ENM und Singapurs IMDA haben beim Asia TV Forum eine auf drei Jahre angelegte Partnerschaft im Umfang von rund 38,8 Millionen Dollar (S$50 Millionen) für Scripted- und Unscripted-Content unterzeichnet, bei der ausgewählte singapurische Unternehmen Produktionsfinanzierung sowie Zugang zu CJ ENMs Know-how und internationalen Vertriebsnetzwerken erhalten. Ziel ist es, lokalen Firmen den Aufbau eigener IP und größerer Produktionen zu ermöglichen. Ergänzend wurde mit der Creative and Media Services (CMS) Initiative ein neues Programm zur Förderung internationaler Post-Production- und VFX-Arbeiten in Singapur vorgestellt.",
-          "score": 8
+          "source": "Deadline",
+          "title": "Emmay Entertainment Teams With AI Company Dashverse On Film & TV Slate; First Fruit Is Sci-Fi Project ‘Ascendance’",
+          "link": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+          "summary": "Emmay Entertainment (Produzent von „Rocket Boys\") und das KI-Unternehmen Dashverse haben eine strategische Partnerschaft zur gemeinsamen Entwicklung von drei hybriden Film- und Serienprojekten geschlossen, die auf Dashverses KI-Filmproduktionsplattform Manto (ehemals Frameo) realisiert werden. Das erste Projekt ist „Ascendance\", eine auf dem gleichnamigen Sci-Fi-Werk von Dr. Sadhna Shanker basierende, KI-produzierte Anime-Serie, deren Veröffentlichung für Sommer 2027 geplant ist. Ziel der Kooperation ist es, IP schneller, skalierbarer und kostengünstiger in international vermarktbare Inhalte zu überführen.",
+          "score": 7
         },
         {
           "source": "Variety",
-          "title": "‘Pirates of the Caribbean’ Writer Stuart Beattie and the Filmmakers Behind Skydance-Selected Singapore Projects on Taking Local Stories Global",
-          "link": "https://variety.com/2026/tv/markets-festivals/pirates-of-the-caribbean-writer-skydance-singapore-stories-1236962685/",
-          "summary": "Die IMDA–Skydance Unscripted-Initiative, eine Partnerschaft zwischen Skydance und Singapurs Infocomm Media Development Authority, hat mit \"Teeth in Trouble\" (Ananya Pictures) und \"One Hell of a Shift\" (Threesixzero Productions) ihre ersten beiden Unscripted-Projekte ausgewählt, die sich bereits in der Vorproduktion befinden. Skydance TV hat für \"Teeth in Trouble\" eine Erstbestellung von drei 45-minütigen Episoden erteilt, während beide Produzenten vom IMDA-Talent-Accelerator-Programm mit einem Budget von 154 Millionen US-Dollar über drei Jahre profitieren. Die Initiative verdeutlicht Singapurs strategische Bemühungen, lokale Geschichten für den internation",
-          "score": 9
-        },
-        {
-          "source": "Variety",
-          "title": "CJ ENM Sets Sights on Mainstream North America as It Expands FAST Channels and Tving Hubs Abroad (EXCLUSIVE)",
-          "link": "https://variety.com/2026/tv/markets-festivals/cj-enm-mainstream-north-america-fast-growth-tving-hubs-1236961719/",
-          "summary": "CJ ENM plant für 2027 eine verstärkte Expansion in Nordamerika, um koreanische Inhalte über Plattformpartnerschaften, werbefinanzierte FAST- und AVOD-Kanäle sowie Lokalisierung an ein breiteres Mainstream-Publikum zu bringen, während zugleich der Fokus auf Indien, MENA und Südostasien bestehen bleibt. Neben Scripted-Serien will das Unternehmen auch den internationalen Markt für koreanische Unscripted-Formate, Lifestyle- und Genre-Programme ausbauen, um die Attraktivität von K-Content über K-Dramen und K-Pop hinaus zu erweitern. Die Strategie setzt dabei laut SVP Jangho Seo und EVP Sebastian Kim gezielt auf marktspezifische strategische Part",
+          "title": "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
+          "link": "https://variety.com/2026/film/awards/violinist-director-coproduction-only-way-1236963963/",
+          "summary": "Ervin Han, Co-Regisseur des mit dem Annecy Cristal ausgezeichneten Animationsfilms „The Violinist\", betonte auf der Asian Academy Creative Awards-Konferenz in Singapur, dass die Singapur-Spanien-Italien-Koproduktion die einzige Möglichkeit war, einen singapurischen Animationsfilm zu realisieren, da das Land über keine eigene Animationsfilmindustrie verfügt. Han plädierte dafür, dass Produzenten zunächst verstärkt innerasiatische Koproduktionen anstreben sollten, bevor sie nach Europa blicken. Der WWII-Film eines Erstlingsregisseurs ist der erste singapurische Animationsspielfilm seit Eric Khoos „Tatsumi\" vor über 15 Jahren.",
           "score": 7
         }
       ]
