@@ -1,104 +1,62 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "articles": [
         {
-          "source": "DWDL",
-          "title": "Prime Video dominiert die Streaming-Charts im November",
-          "link": "https://www.dwdl.de/zahlenzentrale/108818/prime_video_dominiert_die_streamingcharts_im_november/",
-          "summary": "Prime Video führte im November die AGF-Streaming-Charts an, angetrieben vor allem durch die exklusiv übertragenen Champions-League-Spiele, die sich als größte Streaming-Hits des Monats erwiesen. Zusätzlich sicherte sich die Eigenproduktion „Der Herr der Ringe: Die Ringe der Macht“ eine Spitzenposition und untermauerte damit die Dominanz des Anbieters im Streaming-Markt.",
-          "score": 10
-        },
-        {
-          "source": "DWDL",
-          "title": "Mit Heidi Klum: Netflix adaptiert \"Got Talent\" in Deutschland neu",
-          "link": "https://www.dwdl.de/nachrichten/108811/mit_heidi_klum_netflix_adaptiert_got_talent_in_deutschland_neu_/",
-          "summary": "Netflix bringt 2027 eine neue deutsche Adaption des Castingformats \"Got Talent\" an den Start, produziert von der UFA. Als prominente Besetzung ist Heidi Klum an Bord, die mit dem Format bereits bestens vertraut ist.",
-          "score": 8
-        },
-        {
-          "source": "DWDL",
-          "title": "Spiegel TV Studios schließt eigene Postproduktion",
-          "link": "https://www.dwdl.de/nachrichten/108805/spiegel_tv_studios_schliesst_eigene_postproduktion/",
-          "summary": "Spiegel TV Studios stellt im kommenden Jahr die eigene TV-Postproduktion ein und vergibt diese künftig an externe Partner, da der Betrieb aufgrund veränderter Marktbedingungen und sinkender Nachfrage nicht mehr wirtschaftlich ist. Von der Schließung sind 28 Mitarbeitende betroffen.",
-          "score": 8
-        },
-        {
-          "source": "DWDL",
-          "title": "Studios auf Stoffsuche zwischen Romance und Cosy Crime",
-          "link": "https://www.dwdl.de/nachrichten/108790/studios_auf_stoffsuche_zwischen_romance_und_cosy_crime/",
-          "summary": "Bei der Content London diskutierten führende Produktionsstudios wie Fremantle, Fifth Season, ITV Studios und Studio TF1 America über aktuelle Investitionsschwerpunkte und gefragte Programmformate. Im Fokus stehen dabei insbesondere die Genres Romance und Cosy Crime, die derzeit eine hohe Nachfrage im Markt verzeichnen.",
-          "score": 9
-        },
-        {
-          "source": "DWDL",
-          "title": "\"The Darkness\": ARD startet mit Bestseller-Verfilmung ins Jahr",
-          "link": "https://www.dwdl.de/nachrichten/108802/the_darkness_ard_startet_mit_bestsellerverfilmung_ins_jahr/",
-          "summary": "Die ARD startet mit der Nordic-Noir-Serie \"The Darkness – Tod im Eis\", einer internationalen Koproduktion und Bestseller-Verfilmung, ins neue Jahr. Die Serie wird direkt zum Jahresbeginn in der ARD-Mediathek verfügbar sein.",
-          "score": 7
-        },
-        {
           "source": "meedia",
-          "title": "Netflix holt \"Das Supertalent\" nach Deutschland Heidi Klum geht schon wieder fremd Heidi Klum, eigentlich mit “GNTM” ja eine der wichtigsten ProSieben-Protagonistinnen, kehrt zu ihren Show-Wurzeln zurück",
-          "link": "https://meedia.de/news/beitrag/25574-heidi-klum-geht-schon-wieder-fremd.html",
-          "summary": "Netflix plant für 2027 eine deutsche Neuauflage des Castingshow-Formats „Got Talent“ (ehemals „Das Supertalent“), die von UFA Show & Factual produziert werden soll – mit Heidi Klum als international bekanntem Gesicht. Für den Streamingdienst bedeutet dies einen Vorstoß ins Showformat-Geschäft, während RTL, wo das Format zuletzt 2023 lief, und ProSieben (Klums GNTM-Heimat) leer ausgehen. Klum, die bereits elf Staffeln bei „America’s Got Talent“ in der Jury saß, setzt damit ihren Plattformwechsel fort.",
-          "score": 7
-        },
-        {
-          "source": "meedia",
-          "title": "TV-Quoten & Streaming-Charts \"Joko & Klaas gegen ProSieben\" fällt auf Allzeit-Tief Der...",
-          "link": "https://meedia.de/news/beitrag/25572-quot-joko-amp-klaas-gegen-prosieben-quot-faellt-auf-allzeit-tief.html",
-          "summary": "Die ProSieben-Show \"Joko & Klaas gegen ProSieben\" erreichte die niedrigste Zuschauerzahl ihrer Geschichte, während das DFB-Pokal-Achtelfinale zwischen Eintracht Frankfurt und Borussia Dortmund mit 4,40 Millionen Zuschauern (20,8 Prozent Marktanteil) den Prime-Time-Erfolg des Abends im Ersten darstellte. Als stärkster TV-Konkurrent zum Fußball behauptete sich RTLs \"Bauer sucht Frau\", während die 20-Uhr-\"Tagesschau\" mit 4,68 Millionen Zuschauern den Tagessieg holte.",
-          "score": 8
-        },
-        {
-          "source": "meedia",
-          "title": "Großer Anbieter von FAST-Channels Brigitte Slattery ist Head of Samsung TV Plus in der EMEA-Region...",
-          "link": "https://meedia.de/news/beitrag/25568-brigitte-slattery-ist-head-of-samsung-tv-plus-in-der-emea-region.html",
-          "summary": "Samsung TV Plus hat Brigitte Slattery zur Head of EMEA ernannt, die von London aus 19 Märkte verantwortet und das FAST-Channel-Geschäft ausbauen soll. In ihrer vorherigen Rolle als APAC-Chefin verdreifachte sie die Kanalanzahl auf knapp 1.000 und schloss Deals mit Studios wie BBC Studios, NBCUniversal und Sony Pictures Television. Der werbefinanzierte Streamingdienst, der aktuell knapp 5.000 Kanäle in 30 Ländern bietet, will sein Content-Angebot in der EMEA-Region mit internationalen und lokalen Inhalten deutlich erweitern.",
+          "title": "Video Daily: TV-Quoten & Streaming-Charts RTL-Jahresrückblick \"Menschen, Bilder, Emotionen\" holt beste Marktanteile seit fünf Jahren Schöne Zahlen für die RTL-Show “2026! Menschen, Bilder, Emotionen”. Zwar ist sie weiterhin kein so großer Erfolg mehr wie in den 2000er-Jahren, doch mit Marktanteilen von 10,9 Prozent im Gesamtpublikum und 14,0 Prozent bei den 14- bis 49-Jährigen erzielte sie die besten Werte seit 2021. Der Prime-Time-Sieg ging am Donnerstag dennoch an den ARD-Krimi “Steirerbiest”",
+          "link": "https://meedia.de/news/beitrag/25588-rtl-jahresrueckblick-quot-menschen-bilder-emotionen-quot-holt-beste-marktanteile-seit-fuenf-jahren.html",
+          "summary": "RTLs Jahresrückblick \"2026! Menschen, Bilder, Emotionen\" erzielte mit 10,9 Prozent Marktanteil im Gesamtpublikum und 14,0 Prozent bei den 14- bis 49-Jährigen die besten Werte seit 2021. Den Prime-Time-Sieg am Donnerstag sicherte sich jedoch der ARD-Krimi \"Steirerbiest\" mit herausragenden 27,2 Prozent Marktanteil und 5,84 Millionen Zuschauern. Das ZDF blieb mit seiner \"Großen Weihnachtsshow\" bei nur 13,4 Prozent unter dem Senderdurchschnitt.",
           "score": 7
         },
         {
           "source": "Guardian Media",
-          "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-          "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-          "summary": "Chinas staatliche Rundfunkaufsicht hat neue Maßnahmen erlassen, um „vulgäre\" und „homogene\" Mikrodrama-Inhalte auf Streaming-Plattformen einzudämmen. Im Visier stehen dabei formelhafte Erzählmuster wie dominante CEO-Figuren und Zeitreise-Narrative, die als übermäßig standardisiert gelten.",
+          "title": "Downing Street says it wants to find a ’sustainable funding model’ amid BBC funding debate – as it happened",
+          "link": "https://www.theguardian.com/media/live/2026/dec/04/us-donald-trump-bbc-plan-extend-licence-fee-netflix-prime-subscribers-latest-news-updates",
+          "summary": "Downing Street betont im Rahmen der laufenden Debatte über die BBC-Finanzierung, ein nachhaltiges und faires Finanzierungsmodell finden zu wollen, das den Sender schützt. Konkrete Entscheidungen über mögliche Änderungen am bisherigen Modell seien jedoch noch nicht getroffen worden.",
           "score": 7
         },
         {
           "source": "Guardian Media",
-          "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
-          "link": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
-          "summary": "Elstree Studios, Produktionsstandort von Star Wars, EastEnders und Strictly Come Dancing, warnt vor einer möglichen Schließung, sollte der Bau eines benachbarten 14-stöckigen Wohnhochhauses genehmigt werden. Das geplante Projekt würde direkt an das Studiogelände angrenzen und dessen Betrieb gefährden.",
-          "score": 8
-        },
-        {
-          "source": "Deadline",
-          "title": "Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief",
-          "link": "https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361/",
-          "summary": "Oliver Rawlins, langjähriger VP of Communications für die EMEA-Region, hat Netflix nach über sieben Jahren verlassen – sein Abgang steht nicht im Zusammenhang mit der jüngsten 6%-Entlassungswelle unter Co-CEO Ted Sarandos. Übergangsweise übernimmt Ruth Settle (VP Communications UK & Irland) die Leitung des Teams, bis ein Nachfolger benannt wird; damit vervollständigt Chief Communications Officer Dani Dudeck ihren personellen Umbau der regionalen Kommunikationsführung. Während seiner Amtszeit verantwortete Rawlins unter anderem Kampagnen für „Adolescence“, „Lupin“ und „Im Westen nichts Neues“, den TF1-Deal in Frankreich sowie zeitwe",
+          "title": "BBC licence fee could be cut by £30 under plans to make streaming viewers pay",
+          "link": "https://www.theguardian.com/media/2026/dec/03/bbc-licence-fee-cut-streaming-viewers-pay",
+          "summary": "Die britische Regierung erwägt, die BBC-Rundfunkgebühr um bis zu 30 Pfund zu senken, sofern die Gebührenpflicht auf Streaming-Nutzer ausgeweitet wird. Damit müssten künftig auch Zuschauer von Diensten wie Netflix zahlen, selbst wenn sie keine BBC-Inhalte konsumieren. Das Vorhaben zielt auf eine Neustrukturierung der Finanzierungsbasis des öffentlich-rechtlichen Rundfunks angesichts veränderter Sehgewohnheiten ab.",
           "score": 7
         },
         {
           "source": "Deadline",
-          "title": "BBC Licence Fee Could Be Slashed 17% To Tackle Concerns About So-Called “Netflix Tax”",
-          "link": "https://deadline.com/2026/12/bbc-licence-fee-slashed-netflix-tax-1237239354/",
-          "summary": "Die britische Regierung erwägt, die BBC-Rundfunkgebühr um 17% von £180 auf £150 zu senken, um die geplante Ausweitung der Gebühr auf On-Demand-Streamingdienste wie Netflix (die sogenannte \"Netflix-Steuer\") politisch akzeptabler zu machen. Eine YouGov-Umfrage ergab, dass 69% der britischen Bevölkerung diese Erweiterung als \"unfair\" einstufen, weshalb Minister nun über eine Kompensation durch Gebührensenkung nachdenken. Durch die breitere Erfassung zahlungspflichtiger Haushalte soll die niedrigere Gebühr die Einnahmen der BBC stabil halten, wobei die formalen Finanzierungspläne bereits in der kommenden Woche veröffentlicht werden könnten.",
-          "score": 9
+          "title": "Judge To Allow Kennedy Center To Close As Part Of Renovation Plan, But Urges Congressional Supervision",
+          "link": "https://deadline.com/2026/12/kennedy-center-closure-trump-1237240747/",
+          "summary": "Ein Bundesrichter erlaubt dem Kennedy Center die zweijährige Schließung für Renovierungsarbeiten und wertet diese angesichts der prekären Finanzlage als legitime Ausübung des unternehmerischen Ermessens des Vorstands. Gleichzeitig untersagt Richter Christopher Cooper weiterhin die Benennung der Einrichtung nach Donald Trump und ordnet eine Meldepflicht für etwaige Abrissplanungen an, nachdem ein Foto Trump mit einem \"DEMOLISHED\"-Schild zeigte. Der Richter verweist zudem auf mögliche kongressionale Aufsicht als zusätzliches Kontrollinstrument für das Renovierungsvorhaben.",
+          "score": 7
         },
         {
           "source": "Deadline",
-          "title": "Emmay Entertainment Teams With AI Company Dashverse On Film & TV Slate; First Fruit Is Sci-Fi Project ‘Ascendance’",
-          "link": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
-          "summary": "Emmay Entertainment (Produzent von „Rocket Boys\") und das KI-Unternehmen Dashverse haben eine strategische Partnerschaft zur gemeinsamen Entwicklung von drei hybriden Film- und Serienprojekten geschlossen, die auf Dashverses KI-Filmproduktionsplattform Manto (ehemals Frameo) realisiert werden. Das erste Projekt ist „Ascendance\", eine auf dem gleichnamigen Sci-Fi-Werk von Dr. Sadhna Shanker basierende, KI-produzierte Anime-Serie, deren Veröffentlichung für Sommer 2027 geplant ist. Ziel der Kooperation ist es, IP schneller, skalierbarer und kostengünstiger in international vermarktbare Inhalte zu überführen.",
+          "title": "‘Practical Magic 2’ Sets HBO Max Streaming Release Date",
+          "link": "https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
+          "summary": "„Practical Magic 2“ von Warner Bros./Alcon startet am 11. Dezember auf HBO Max, drei Monate nach dem Kinostart, gefolgt von der linearen HBO-Ausstrahlung am 12. Dezember. Die von Susanne Bier inszenierte Fortsetzung mit Sandra Bullock und Nicole Kidman spielte weltweit rund 106 Millionen Dollar (68 Millionen domestic) ein und knüpft an den Kultklassiker von 1998 an.",
+          "score": 7
+        },
+        {
+          "source": "Hollywood Reporter",
+          "title": "DIRECTV Now Lets You Bundle Netflix, HBO Max and Apple TV for Less",
+          "link": "https://www.hollywoodreporter.com/tv/tv-news/directv-netflix-hbo-max-apple-tv-streaming-package-promo-1236768875/",
+          "summary": "DIRECTV führt ein neues Streaming-Bundle ein, das Netflix, HBO Max und Apple TV unter einer gemeinsamen Abrechnung kombiniert und so den Gesamtpreis reduziert. Verfügbar für Signature- und Genre-Pack-Kunden (außer PREMIER und MyEntertainment), bietet es zwei Varianten: das Value-Paket mit werbefinanzierten Diensten für 27,99 USD/Monat sowie das werbefreie Deluxe-Paket für 43,49 USD/Monat, jeweils zuzüglich eines erforderlichen Basisabonnements ab 20,99 USD/Monat.",
           "score": 7
         },
         {
           "source": "Variety",
-          "title": "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
-          "link": "https://variety.com/2026/film/awards/violinist-director-coproduction-only-way-1236963963/",
-          "summary": "Ervin Han, Co-Regisseur des mit dem Annecy Cristal ausgezeichneten Animationsfilms „The Violinist\", betonte auf der Asian Academy Creative Awards-Konferenz in Singapur, dass die Singapur-Spanien-Italien-Koproduktion die einzige Möglichkeit war, einen singapurischen Animationsfilm zu realisieren, da das Land über keine eigene Animationsfilmindustrie verfügt. Han plädierte dafür, dass Produzenten zunächst verstärkt innerasiatische Koproduktionen anstreben sollten, bevor sie nach Europa blicken. Der WWII-Film eines Erstlingsregisseurs ist der erste singapurische Animationsspielfilm seit Eric Khoos „Tatsumi\" vor über 15 Jahren.",
+          "title": "How Ella Langley Came to Be America’s Choice, With the History-Making ‘Choosin’ Texas’ and Three Other Smashes in One Calendar Year",
+          "link": "https://variety.com/2026/music/news/ella-langley-multiple-hits-how-it-happened-choosin-texas-1236965424/",
+          "summary": "Die Country-Sängerin Ella Langley ist innerhalb von weniger als einem Jahr zum Superstar aufgestiegen und platzierte 2026 gleich vier Songs in den Top 25 der Hitmakers-Charts, darunter „Be Her\", „I Can't Love You Anymore\" und „Weren't for the Wind\". Ihr größter Erfolg, der Honky-Tonk-Song „Choosin' Texas\", brach den Rekord für die meisten Wochen auf Platz 1 der Billboard Hot 100 und löste damit Mariah Careys „All I Want for Christmas Is You\" ab – ein bemerkenswerter Crossover-Erfolg für ein ausgesprochen klassisch gehaltenes Country-Stück.",
+          "score": 7
+        },
+        {
+          "source": "Variety",
+          "title": "Katseye Reflects on Their ‘Wild’ Ride, From Being in the Public Eye to Protecting Their Peace",
+          "link": "https://variety.com/2026/music/news/katseye-reflects-wild-ride-public-eye-protecting-peace-1236958342/",
+          "summary": "Die K-Pop-inspirierte globale Girlgroup Katseye hat innerhalb kürzester Zeit – seit ihrer Debütsingle 2024 – bemerkenswerte Erfolge erzielt, darunter zwei Grammy-Nominierungen (u.a. Best New Artist), große Coachella-Auftritte und ihren ersten Nummer-eins-Platz auf dem Billboard 200 mit der EP „Wild“. Die Mitglieder führen ihren Erfolg vor allem auf die Zelebrierung kultureller Vielfalt und die einzigartige Verbindung von K-Pop und westlichem Pop zurück. Die Gruppe entstand aus der Reality-Serie „Dream Academy“ (2023), wodurch Fans ihre Entwicklung von Beginn an mitverfolgen konnten.",
           "score": 7
         }
       ]
