@@ -1,62 +1,69 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "articles": [
         {
+          "source": "DWDL",
+          "title": "\"Die Toten von Marnow\" soll mit dritter Staffel enden",
+          "link": "https://www.dwdl.de/nachrichten/108849/die_toten_von_marnow_soll_mit_dritter_staffel_enden/",
+          "summary": "Die ARD-Krimiserie \"Die Toten von Marnow\" wird mit einer dritten und finalen Staffel unter dem Titel \"Der Absturz – Die Toten von Marnow III\" abgeschlossen, für die vier Folgen geplant sind. Der Rundfunkrat des NDR hat dem entsprechenden Vorhaben zugestimmt, nachdem die bisherigen Staffeln mit großem Erfolg liefen.",
+          "score": 8
+        },
+        {
+          "source": "DWDL",
+          "title": "Das sind die Serien-Highlights der ARD zu Beginn des Jahres 2027",
+          "link": "https://www.dwdl.de/nachrichten/108845/das_sind_die_serienhighlights_der_ard_zu_beginn_des_jahres_2027/",
+          "summary": "Die ARD startet 2027 mit mehreren Serien-Highlights, die überwiegend zuerst in der Mediathek und linear nur am Programmrand ausgestrahlt werden, darunter die vierte Staffel der Ski-Serie \"School of Champions\" (ab 29. Januar) und das Familiendrama \"Playing Nice\" (ab 22. Januar). Zudem kehren \"Die Zweiflers\" am 15. Januar mit Hollywood-Verstärkung durch Fran Drescher zurück, während \"The Darkness - Tod im Eis\" bereits ab dem 1. Januar abrufbar ist.",
+          "score": 8
+        },
+        {
+          "source": "DWDL",
+          "title": "Hochkant-Action: Ninja-Kämpferin soll neue Microdrama-App anschieben",
+          "link": "https://www.dwdl.de/nachrichten/108820/hochkantaction_ninjakaempferin_soll_neue_microdramaapp_anschieben/",
+          "summary": "Die Produktionsfirma Saxonia Media bringt mit ihrem Label Red Pony Pictures erstmals das Genre \"Martial-Arts-Action-Comedy\" ins Vertical-Drama-Format, um die bislang unterrepräsentierte männliche Zielgruppe (unter 30 Prozent auf klassischen Microdrama-Apps) zu erschließen. Die erste Produktion, die 40-teilige Serie \"The Last Daughter of the Ninja Throne\", wurde bereits im Oktober abgedreht und entsteht in Kooperation mit den Action-Spezialisten von Roundhousefilm und New Flesh Films. Laut Red-Pony-Leiter Gregor Sauter eignen sich choreografierte Kampfszenen ideal fürs Hochformat, um Action-, Gaming- und Webtoon-Fans ins",
+          "score": 7
+        },
+        {
+          "source": "DWDL",
+          "title": "ProSiebenSat.1 verkauft auch AdTech-Tochter Virtual Minds",
+          "link": "https://www.dwdl.de/nachrichten/108824/prosiebensat1_verkauft_auch_adtechtochter_virtual_minds/",
+          "summary": "ProSiebenSat.1 verkauft im Rahmen seiner Fokussierung auf das Unterhaltungsgeschäft die AdTech-Tochter Virtual Minds an die MediaScale Capital GmbH (MediaScale Group); der Deal ist unterzeichnet, der Vollzug zum Jahreswechsel geplant, der Kaufpreis bleibt ungenannt. Virtual Minds spielte bislang eine zentrale Rolle bei Programmatic und Addressable TV, insbesondere beim Joint Venture d-force mit RTL Deutschland – laut P7S1 hat der Eigentümerwechsel jedoch keine direkten Auswirkungen auf d-force, da die Active-Agent-Technologie weiter uneingeschränkt nutzbar bleibt. Damit dürfte auch der frühere Streit zwischen P",
+          "score": 7
+        },
+        {
+          "source": "DWDL",
+          "title": "ProSieben lässt \"The Masked Singer\" 2027 pausieren",
+          "link": "https://www.dwdl.de/nachrichten/108828/prosieben_laesst_the_masked_singer_2027_pausieren/",
+          "summary": "ProSieben lässt seine einstige Quoten-Erfolgsshow \"The Masked Singer\" im Jahr 2027 erstmals pausieren, nachdem die 13. Staffel mit nur rund acht Prozent Marktanteil in der Zielgruppe der 14- bis 49-Jährigen das bislang schwächste Ergebnis erzielte. Zuvor hatte der Sender vergeblich versucht, das Format mit Änderungen wie dem Wechsel von Live- zu Aufzeichnung, einer Erhöhung auf 16 Masken und dem Verzicht auf den Samstagabend-Sendeplatz zu stabilisieren. Zudem soll laut \"Bild\" auch \"Schlag den Star\" mit Matthias Opdenhövel 2027 von bisher neun bis zehn auf nur vier Ausgaben reduziert werden",
+          "score": 7
+        },
+        {
+          "source": "DWDL",
+          "title": "ARD, ZDF und Private legen Leitlinien zur KI-Kennzeichnung vor",
+          "link": "https://www.dwdl.de/nachrichten/108823/ard_zdf_und_private_legen_leitlinien_zur_kikennzeichnung_vor/",
+          "summary": "ARD, ZDF und der Privatsender-Verband VAUNET haben gemeinsame Leitlinien zur Kennzeichnung KI-generierter Inhalte vorgelegt, die Medienhäusern die Umsetzung der Transparenzanforderungen der europäischen KI-Verordnung erleichtern sollen. Kern ist ein dreistufiges Modell, das sich nach Art des KI-Einsatzes und dem Verwechslungsrisiko mit der Realität richtet: von keiner Kennzeichnungspflicht bei rein unterstützendem oder redaktionell kontrolliertem Einsatz über allgemeine Transparenzhinweise bis hin zur unmittelbaren Kennzeichnung bei realitätsnahen, potenziell irreführenden Inhalten.",
+          "score": 8
+        },
+        {
           "source": "meedia",
-          "title": "Video Daily: TV-Quoten & Streaming-Charts RTL-Jahresrückblick \"Menschen, Bilder, Emotionen\" holt beste Marktanteile seit fünf Jahren Schöne Zahlen für die RTL-Show “2026! Menschen, Bilder, Emotionen”. Zwar ist sie weiterhin kein so großer Erfolg mehr wie in den 2000er-Jahren, doch mit Marktanteilen von 10,9 Prozent im Gesamtpublikum und 14,0 Prozent bei den 14- bis 49-Jährigen erzielte sie die besten Werte seit 2021. Der Prime-Time-Sieg ging am Donnerstag dennoch an den ARD-Krimi “Steirerbiest”",
-          "link": "https://meedia.de/news/beitrag/25588-rtl-jahresrueckblick-quot-menschen-bilder-emotionen-quot-holt-beste-marktanteile-seit-fuenf-jahren.html",
-          "summary": "RTLs Jahresrückblick \"2026! Menschen, Bilder, Emotionen\" erzielte mit 10,9 Prozent Marktanteil im Gesamtpublikum und 14,0 Prozent bei den 14- bis 49-Jährigen die besten Werte seit 2021. Den Prime-Time-Sieg am Donnerstag sicherte sich jedoch der ARD-Krimi \"Steirerbiest\" mit herausragenden 27,2 Prozent Marktanteil und 5,84 Millionen Zuschauern. Das ZDF blieb mit seiner \"Großen Weihnachtsshow\" bei nur 13,4 Prozent unter dem Senderdurchschnitt.",
-          "score": 7
+          "title": "Leitlinien zur KI-Verordnung der EU Wie ARD, ZDF und Vaunet KI-Inhalte kennzeichnen wollen Die...",
+          "link": "https://meedia.de/news/beitrag/25590-wie-ard-zdf-und-vaunet-ki-inhalte-kennzeichnen-wollen.html",
+          "summary": "ARD, ZDF und der Privatsenderverband Vaunet haben gemeinsame Leitlinien zur Umsetzung der Transparenzpflichten nach Artikel 50 des EU AI Act erarbeitet, die seit dem 2. August 2026 die Kennzeichnung KI-generierter oder -manipulierter Inhalte verbindlich vorschreiben. Das dreistufige Modell reicht von kennzeichnungsfreien Inhalten mit nur unterstützendem KI-Einsatz (Stufe 1) über allgemeine Transparenzhinweise etwa im Vor- oder Abspann (Stufe 2) bis zu – implizit – weitergehenden Kennzeichnungen, insbesondere bei authentisch wirkenden Deepfakes.",
+          "score": 8
         },
         {
-          "source": "Guardian Media",
-          "title": "Downing Street says it wants to find a ’sustainable funding model’ amid BBC funding debate – as it happened",
-          "link": "https://www.theguardian.com/media/live/2026/dec/04/us-donald-trump-bbc-plan-extend-licence-fee-netflix-prime-subscribers-latest-news-updates",
-          "summary": "Downing Street betont im Rahmen der laufenden Debatte über die BBC-Finanzierung, ein nachhaltiges und faires Finanzierungsmodell finden zu wollen, das den Sender schützt. Konkrete Entscheidungen über mögliche Änderungen am bisherigen Modell seien jedoch noch nicht getroffen worden.",
-          "score": 7
-        },
-        {
-          "source": "Guardian Media",
-          "title": "BBC licence fee could be cut by £30 under plans to make streaming viewers pay",
-          "link": "https://www.theguardian.com/media/2026/dec/03/bbc-licence-fee-cut-streaming-viewers-pay",
-          "summary": "Die britische Regierung erwägt, die BBC-Rundfunkgebühr um bis zu 30 Pfund zu senken, sofern die Gebührenpflicht auf Streaming-Nutzer ausgeweitet wird. Damit müssten künftig auch Zuschauer von Diensten wie Netflix zahlen, selbst wenn sie keine BBC-Inhalte konsumieren. Das Vorhaben zielt auf eine Neustrukturierung der Finanzierungsbasis des öffentlich-rechtlichen Rundfunks angesichts veränderter Sehgewohnheiten ab.",
+          "source": "Deadline",
+          "title": "Viola Davis Exits Paramount+ Series ‘Ascent’",
+          "link": "https://deadline.com/2026/12/viola-davis-drops-out-ascent-paramount-plus-series-exit-1237241410/",
+          "summary": "Viola Davis verlässt aufgrund kreativer Differenzen die Hauptrolle des Paramount+-Thrillers „Ascent\" von John Logan, dessen Serienbestellung maßgeblich durch ihr Engagement gesichert worden war. Die Suche nach einem Ersatz läuft, während die übrige Besetzung (Sam Heughan, Amy Madigan, Alfred Molina, Selton Mello) an Bord bleibt; der für 2027 geplante Produktionsstart der mit einem 21-Millionen-Dollar-Steuerkredit geförderten Serie könnte sich verzögern. Der Ausstieg erfolgte einvernehmlich und steht laut Bericht nicht im Zusammenhang mit dem Führungswechsel nach der Paramount-Übernahme von Warner Bros. Discovery.",
           "score": 7
         },
         {
           "source": "Deadline",
-          "title": "Judge To Allow Kennedy Center To Close As Part Of Renovation Plan, But Urges Congressional Supervision",
-          "link": "https://deadline.com/2026/12/kennedy-center-closure-trump-1237240747/",
-          "summary": "Ein Bundesrichter erlaubt dem Kennedy Center die zweijährige Schließung für Renovierungsarbeiten und wertet diese angesichts der prekären Finanzlage als legitime Ausübung des unternehmerischen Ermessens des Vorstands. Gleichzeitig untersagt Richter Christopher Cooper weiterhin die Benennung der Einrichtung nach Donald Trump und ordnet eine Meldepflicht für etwaige Abrissplanungen an, nachdem ein Foto Trump mit einem \"DEMOLISHED\"-Schild zeigte. Der Richter verweist zudem auf mögliche kongressionale Aufsicht als zusätzliches Kontrollinstrument für das Renovierungsvorhaben.",
-          "score": 7
-        },
-        {
-          "source": "Deadline",
-          "title": "‘Practical Magic 2’ Sets HBO Max Streaming Release Date",
-          "link": "https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
-          "summary": "„Practical Magic 2“ von Warner Bros./Alcon startet am 11. Dezember auf HBO Max, drei Monate nach dem Kinostart, gefolgt von der linearen HBO-Ausstrahlung am 12. Dezember. Die von Susanne Bier inszenierte Fortsetzung mit Sandra Bullock und Nicole Kidman spielte weltweit rund 106 Millionen Dollar (68 Millionen domestic) ein und knüpft an den Kultklassiker von 1998 an.",
-          "score": 7
-        },
-        {
-          "source": "Hollywood Reporter",
-          "title": "DIRECTV Now Lets You Bundle Netflix, HBO Max and Apple TV for Less",
-          "link": "https://www.hollywoodreporter.com/tv/tv-news/directv-netflix-hbo-max-apple-tv-streaming-package-promo-1236768875/",
-          "summary": "DIRECTV führt ein neues Streaming-Bundle ein, das Netflix, HBO Max und Apple TV unter einer gemeinsamen Abrechnung kombiniert und so den Gesamtpreis reduziert. Verfügbar für Signature- und Genre-Pack-Kunden (außer PREMIER und MyEntertainment), bietet es zwei Varianten: das Value-Paket mit werbefinanzierten Diensten für 27,99 USD/Monat sowie das werbefreie Deluxe-Paket für 43,49 USD/Monat, jeweils zuzüglich eines erforderlichen Basisabonnements ab 20,99 USD/Monat.",
-          "score": 7
-        },
-        {
-          "source": "Variety",
-          "title": "How Ella Langley Came to Be America’s Choice, With the History-Making ‘Choosin’ Texas’ and Three Other Smashes in One Calendar Year",
-          "link": "https://variety.com/2026/music/news/ella-langley-multiple-hits-how-it-happened-choosin-texas-1236965424/",
-          "summary": "Die Country-Sängerin Ella Langley ist innerhalb von weniger als einem Jahr zum Superstar aufgestiegen und platzierte 2026 gleich vier Songs in den Top 25 der Hitmakers-Charts, darunter „Be Her\", „I Can't Love You Anymore\" und „Weren't for the Wind\". Ihr größter Erfolg, der Honky-Tonk-Song „Choosin' Texas\", brach den Rekord für die meisten Wochen auf Platz 1 der Billboard Hot 100 und löste damit Mariah Careys „All I Want for Christmas Is You\" ab – ein bemerkenswerter Crossover-Erfolg für ein ausgesprochen klassisch gehaltenes Country-Stück.",
-          "score": 7
-        },
-        {
-          "source": "Variety",
-          "title": "Katseye Reflects on Their ‘Wild’ Ride, From Being in the Public Eye to Protecting Their Peace",
-          "link": "https://variety.com/2026/music/news/katseye-reflects-wild-ride-public-eye-protecting-peace-1236958342/",
-          "summary": "Die K-Pop-inspirierte globale Girlgroup Katseye hat innerhalb kürzester Zeit – seit ihrer Debütsingle 2024 – bemerkenswerte Erfolge erzielt, darunter zwei Grammy-Nominierungen (u.a. Best New Artist), große Coachella-Auftritte und ihren ersten Nummer-eins-Platz auf dem Billboard 200 mit der EP „Wild“. Die Mitglieder führen ihren Erfolg vor allem auf die Zelebrierung kultureller Vielfalt und die einzigartige Verbindung von K-Pop und westlichem Pop zurück. Die Gruppe entstand aus der Reality-Serie „Dream Academy“ (2023), wodurch Fans ihre Entwicklung von Beginn an mitverfolgen konnten.",
+          "title": "Contenders Film International Underway With 14 Movies In The Global Spotlight",
+          "link": "https://deadline.com/2026/12/contenders-film-international-2026-movies-1237238523/",
+          "summary": "Deadlines virtuelle „Contenders Film International\"-Veranstaltung präsentiert 14 für den Auslandsoscar eingereichte Filme, deren Stars und Kreative ihren Weg durch die Awards-Saison diskutieren – vor dem Hintergrund einer Rekordzahl von 101 einreichenden Ländern und einer neuen Regel, nach der Gewinner der Hauptwettbewerbe von sechs Top-Festivals (Berlin, Busan, Cannes, Sundance, Toronto, Venedig) automatisch qualifiziert sind. Zu den vorgestellten Titeln zählen der in Sundance ausgezeichnete albanischsprachige Beitrag „Shame and Money\" von Visar Morina, Brasiliens Coming-of-Age-Film „Gugu's World\", Schwedens schwarze Komödie „",
           "score": 7
         }
       ]
