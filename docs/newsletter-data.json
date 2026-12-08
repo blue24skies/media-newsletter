@@ -1,132 +1,118 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "articles": [
         {
           "source": "DWDL",
-          "title": "\"Wetten, dass..?\" war für das ZDF auch online ein großer Erfolg",
-          "link": "https://www.dwdl.de/nachrichten/108870/wetten_dass_war_fuer_das_zdf_auch_online_ein_grosser_erfolg/",
-          "summary": "Die ZDF-Show \"Wetten, dass..?\" mit den erstmals moderierenden Kaulitz-Zwillingen erzielte nach knapp 10 Millionen TV-Zuschauern auch online große Erfolge: 1,51 Millionen Videoviews in zwei Tagen sowie 993.000 Views beim Event-Livestream machten die Sendung zum erfolgreichsten Unterhaltungsformat des Jahres im ZDF-Streamingportal. Im Vergleich zur Ausgabe 2023 verdoppelten sich die Abrufe der Hauptsendung, während sich die Livestream-Views nahezu vervierfachten; erfolgreichstes Einzelvideo war das Duett von Vicky Leandros und Nina Chuba mit 172.000 Views.",
-          "score": 10
+          "title": "Rabe zieht Bilanz: \"Das würde ich heute anders machen\"",
+          "link": "https://www.dwdl.de/nachrichten/108891/rabe_zieht_bilanz_das_wuerde_ich_heute_anders_machen/",
+          "summary": "Nach fast 15 Jahren übergibt Thomas Rabe zum Jahreswechsel die Bertelsmann-Führung und betont im dpa-Interview, dass die Transformation der Medienhäuser durch KI weitergehen und sich beschleunigen werde, was den Wegfall bestimmter Tätigkeiten bedeute. Den Stellenabbau bei RTL und Sky verteidigt er mit der Notwendigkeit, alle Kostenstrukturen anzupassen, wobei die Substanz der Geschäfte – gemessen an Marktanteilen und Abonnentenzahlen – gewahrt bleiben solle. Positiv bewertet Rabe zudem die Rückkehr von Stefan Raab als \"guten Deal\".",
+          "score": 7
         },
         {
           "source": "DWDL",
-          "title": "Skydance und Mediawan vereinbaren Produktionspartnerschaft",
-          "link": "https://www.dwdl.de/nachrichten/108860/skydance_und_mediawan_vereinbaren_produktionspartnerschaft/",
-          "summary": "Skydance hat eine mehrjährige Produktionspartnerschaft mit der Mediawan-Gruppe geschlossen, um in sieben Ländern – darunter Deutschland über Leonine Studios – gemeinsam neue fiktionale Serien zu entwickeln und zu produzieren. Die Kooperation knüpft an die bereits enge Zusammenarbeit von Leonine mit dem inzwischen in Skydance aufgegangenen Warner-Bros.-Discovery-/Paramount-Geschäft an und unterstreicht Skydances strategischen Fokus auf lokale Eigenproduktionen außerhalb der USA. Finanzielle Details oder ein Investitionsvolumen wurden nicht bekannt gegeben.",
-          "score": 10
-        },
-        {
-          "source": "DWDL",
-          "title": "So hielten Bill und Tom das ZDF-Publikum vor dem Fernseher",
-          "link": "https://www.dwdl.de/aeos/108854/so_hielten_bill_und_tom_das_zdfpublikum_vor_dem_fernseher/",
-          "summary": "Die \"Wetten, dass..?\"-Premiere der Kaulitz-Brüder erzielte laut All Eyes On Screens (basierend auf Vodafone-Haushaltsdaten) von Beginn an hohe Reichweiten und ließ die Konkurrenz deutlich hinter sich. Trotz leichter Wellenbewegungen während Talk-Sequenzen hielt das ZDF einen Großteil des Publikums bis zum Abspann, wobei es gegen 21:45 Uhr und zum Sendungsende zusätzlich Zuschauer vom endenden ARD-Krimi gewinnen konnte.",
+          "title": "\"Rosenheim-Cops\": \"Es gabat an Abschied\" - und an Rekord",
+          "link": "https://www.dwdl.de/zahlenzentrale/108885/rosenheimcops_es_gabat_an_abschied__und_an_rekord/",
+          "summary": "Die \"Rosenheim-Cops\" erreichten durch den Abschied von Marisa Burger (Rolle: Miriam Stockl) in KW 48 mit einer Streaming-Nettoreichweite von 0,723 Millionen den höchsten Wert seit Beginn der AGF-Ausweisung 2024. RTLzwei verzeichnet mit \"Der Promihof\" (0,739 Mio.) steigende Reichweiten nahe dem Bestwert aus Staffel 1, während \"Love Island VIP\" weiter hinter den Vorjahreswerten zurückbleibt. An der Spitze der Streaming-Charts behauptete sich Prime Video mit der Champions League (3,58 Mio.) und \"The Rings of Power\" als stärkstem fiktionalen Angebot.",
           "score": 8
+        },
+        {
+          "source": "DWDL",
+          "title": "Apple TV nennt Termin für zweite Staffel von \"Krank Berlin\"",
+          "link": "https://www.dwdl.de/nachrichten/108886/apple_tv_nennt_termin_fuer_zweite_staffel_von_krank_berlin/",
+          "summary": "Die zweite Staffel der Serie „Krank Berlin“ startet am 24. Februar 2027 auf Apple TV und umfasst erneut acht Folgen, die wöchentlich mittwochs veröffentlicht werden. Das Staffelfinale ist für den 14. April 2027 angesetzt. Der Start erfolgt rund zwei Jahre nach Veröffentlichung der ersten Staffel.",
+          "score": 10
+        },
+        {
+          "source": "DWDL",
+          "title": "RTL startet auch in Deutschland Bundle aus RTL+ und Wow",
+          "link": "https://www.dwdl.de/nachrichten/108880/rtl_startet_auch_in_deutschland_bundle_aus_rtl_und_wow/",
+          "summary": "RTL und Sky Deutschland bringen in Deutschland ein gemeinsames Bundle-Angebot aus RTL+ Premium und Wow an den Start, das Entertainment-Inhalte mit Live-Sport in einem Paket vereint. Das bereits länger angekündigte Kombiangebot ist ab sofort verfügbar und zielt auf Nutzer, die sowohl Sport- als auch Unterhaltungsinhalte streamen möchten.",
+          "score": 9
+        },
+        {
+          "source": "DWDL",
+          "title": "MagentaTV führt Wechsel-Option bei Streamingdiensten ein",
+          "link": "https://www.dwdl.de/nachrichten/108878/magentatv_fuehrt_wechseloption_bei_streamingdiensten_ein/",
+          "summary": "Die Deutsche Telekom startet mit MagentaTV Smart+ einen Tarif, der es Kunden ermöglicht, monatlich zwischen den Streamingdiensten Netflix, Disney+ und HBO Max zu wechseln. Für 13 Euro monatlich erhalten Nutzer zusätzlich lineares Fernsehen, MagentaTV+ sowie RTL+ Premium, wobei Neukunden im Rahmen einer Aktion mit 24-monatiger Vertragsbindung die ersten sechs Monate kostenlos erhalten. Beworben wird der Start durch eine Kampagne mit Palina Rojinski in der Hauptrolle.",
+          "score": 9
         },
         {
           "source": "kress",
-          "title": "000 Vollzahler: Der schwierige Start von Focus+ Jahrelang führte Burda den Focus und Focus Online getrennt, jetzt legt der Konzern beide zusammen.",
-          "link": "https://kress.de/news/beitrag/157838-gratis-aktion-abgebrochen-rund-7-000-vollzahler-der-schwierige-start-von-focus.html",
-          "summary": "Burda führt die bislang getrennten Einheiten von Focus (Print) und Focus Online an seinem Münchner Stammsitz zusammen und setzt verstärkt auf das Bezahlangebot Focus+, das Ende September allerdings erst rund 7.000 Vollzahler zählte und damit Erlöse im niedrigen siebenstelligen Bereich generierte. Eine Gratis-Aktion für 18- bis 29-Jährige wurde wegen schwacher Nachfrage abgebrochen, während die bisherige Digitalsparte mit etwa 22 Mio. Euro Ergebnis bei 118 Mio. Euro Umsatz wirtschaftlich erfolgreich war und das gedruckte Magazin unter Auflagendruck steht.",
+          "title": "Thomas Rabe räumt Fehler bei Gruner + Jahr ein Kurz vor seinem Abschied von der Bertelsmann-Spitze...",
+          "link": "https://kress.de/news/beitrag/157880-wuerde-ich-so-nicht-noch-einmal-machen-thomas-rabe-raeumt-fehler-bei-gruner-jahr-ein.html",
+          "summary": "Der scheidende Bertelsmann-Chef Thomas Rabe bezeichnet die 2022 erfolgte Zusammenlegung von RTL Deutschland und Gruner + Jahr rückblickend als Fehler, da er die unterschiedlichen Unternehmenskulturen und die Schwierigkeiten der Integration unterschätzt habe. Während einzelne Bereiche wie Verwaltung, Vermarktung und IT sowie der Verbund von Stern, Geo und Capital mit RTL/ntv funktioniert hätten, würde er den pauschalen Zusammenführungskurs für alle Zeitschriften heute anders gestalten. Als weiteren Fehler nennt Rabe seine zeitweise Ämterhäufung bei Bertelsmann, RTL Group, RTL Deutschland und dem Adidas-Aufsichts",
           "score": 7
         },
         {
           "source": "meedia",
-          "title": "Deutschland wächst langsamer als der Rest der Welt Nach Dentsu legt nun Madison &amp; Wall seine Werbemarktprognose vor.",
-          "link": "https://meedia.de/news/beitrag/25601-werbemarktprognose-2027-deutschland-waechst-langsamer-als-der-rest-der-welt.html",
-          "summary": "Das Analysehaus Madison & Wall prognostiziert für den deutschen Werbemarkt ein Wachstum von 6,2 Prozent auf 47,1 Milliarden Euro netto in 2026 und 4,1 Prozent auf 49,1 Milliarden Euro in 2027, wobei Deutschland im internationalen Vergleich hinterherhinkt. Wie bereits Dentsu konstatiert auch Madison & Wall ein Wachstum im digitalen Segment bei gleichzeitigen Verlusten bei TV und Print, setzt das deutsche Marktvolumen jedoch rund 40 Prozent höher an als Dentsu. Die Quartalsdaten 2025 zeigen eine deutliche Abschwächung der Wachstumsdynamik von 12,1 Prozent im ersten auf nur noch 1,9 Proz",
-          "score": 7
-        },
-        {
-          "source": "meedia",
-          "title": "ZAW-Prognose 2026 Werbeinvestitionen steigen um 3,4 Prozent, aber das Wachstum flacht ab Der ZAW erwartet für 2026 ein Plus von 2,7 Prozent im deutschen Gesamtwerbemarkt. Bei den Nettowerbeeinnahmen der Medien zeichnet sich nach Jahren der Beschleunigung Stillstand ab: Sie dürften wie im Vorjahr um rund 4,3 Prozent zulegen. Bei den Werbeinvestitionen erwartet der ZAW in seiner Endjahresprognose für 2026 ein Plus von 3,4 Prozent",
-          "link": "https://meedia.de/news/beitrag/25602-werbeinvestitionen-steigen-um-3-4-prozent-aber-das-wachstum-flacht-ab.html",
-          "summary": "Der ZAW prognostiziert für 2026 ein Wachstum der Werbeinvestitionen um 3,4 Prozent und der Nettowerbeeinnahmen der Medien um 4,3 Prozent, womit die Werbewirtschaft erneut über dem erwarteten Gesamtwirtschaftswachstum von 1,3 Prozent liegt. Allerdings flacht die Wachstumsdynamik nach Jahren der Beschleunigung spürbar ab, und die Lage bleibt angesichts von schwachem privatem Konsum und zurückhaltenden Unternehmensinvestitionen fragil. Für 2027 rechnet der Verband mit einer weiteren Abschwächung bei gleichzeitig zunehmenden Herausforderungen.",
-          "score": 7
-        },
-        {
-          "source": "meedia",
-          "title": "Video Daily: TV-Quoten & Streaming-Charts \"Wer stiehlt mir die Show?\" endet mit Staffel-Hoch Die inzwischen 12.",
-          "link": "https://meedia.de/news/beitrag/25595-quot-wer-stiehlt-mir-die-show-quot-endet-mit-staffel-hoch.html",
-          "summary": "Die 12. Staffel von \"Wer stiehlt mir die Show?\" erreichte mit ihrem Finale einen Staffel-Bestwert von 18,3 Prozent Marktanteil bei den 14- bis 49-Jährigen für ProSieben. Den Prime-Time-Sieg am Sonntagabend sicherte sich dennoch der Stuttgart-\"Tatort\" mit 8,33 Millionen Zuschauern und 33,1 Prozent Gesamtmarktanteil – dem besten Wert für das Ermittler-Duo Lannert und Bootz überhaupt.",
+          "title": "TV-Quoten & Streaming-Charts Tolle Erfolge für die ZDF-Weihnachtskomödie \"Ein Ticket zur...",
+          "link": "https://meedia.de/news/beitrag/25604-tolle-erfolge-fuer-die-zdf-weihnachtskomoedie-quot-ein-ticket-zur-bescherung-quot.html",
+          "summary": "Die ZDF-Weihnachtskomödie \"Ein Ticket zur Bescherung\" gewann am Montagabend die Prime Time im Gesamtpublikum mit 4,69 Millionen Zuschauern und einem starken Marktanteil von 21,0 Prozent. Lediglich bei den 14- bis 49-Jährigen musste sich der Film dem RTL-Format \"Bauer sucht Frau\" (3,16 Mio., 14,9 Prozent) geschlagen geben, das den klaren zweiten Platz der 20.15-Uhr-Wertung belegte.",
           "score": 9
         },
         {
           "source": "Guardian Media",
-          "title": "BBC holds urgent talks after public backlash over licence fee plans",
-          "link": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
-          "summary": "Der BBC-Vorstand hielt am Montag dringende Beratungen ab, nachdem Pläne zur Zukunft der Rundfunkfinanzierung eine wachsende öffentliche Gegenreaktion ausgelöst hatten. Im Zentrum der Kritik steht der Vorschlag, die Rundfunkgebühr auf Streaming-Anbieter wie Netflix auszuweiten.",
-          "score": 10
+          "title": "BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say",
+          "link": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+          "summary": "Ein geplantes Modell, das eine Senkung der TV-Lizenzgebühr mit einer sogenannten „Netflix-Steuer\" auf Streamingdienste kombiniert, könnte die BBC laut Mitarbeitern und Analysten finanziell schlechter stellen. Interne Quellen warnen, dass die Kombination beider Maßnahmen schnell zu geringeren Gesamteinnahmen für die Rundfunkanstalt führen könnte.",
+          "score": 8
         },
         {
           "source": "Guardian Media",
-          "title": "Burnham to make decision on BBC funding within days, sources say",
-          "link": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
-          "summary": "Regierungsquellen zufolge wird Andy Burnham innerhalb der nächsten Tage – noch vor Weihnachten – über die langfristige Finanzierung der BBC entscheiden. Dabei zeichnet sich ab, dass der Premierminister voraussichtlich eine Kürzung anbieten wird.",
+          "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+          "link": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+          "summary": "Ein Branchenbericht zeigt, dass vollständig KI-generierte Musik auf großen Streaming-Plattformen wie Spotify, Apple Music, Deezer, Tidal und YouTube millionenfach abgespielt wird – überwiegend ohne entsprechende Kennzeichnung. Selbst bekannte KI-Künstler wie Sienna Rose und Enlly Blue bleiben für Nutzer unmarkiert und somit nicht als KI-Produktionen erkennbar, was Fragen zu Transparenz und Verbraucherschutz aufwirft.",
+          "score": 7
+        },
+        {
+          "source": "Deadline",
+          "title": "Skydance Bosses Continue To Ding — And Praise — Inherited Warner Bros Slate",
+          "link": "https://deadline.com/2026/12/skydance-david-ellison-ynon-kreiz-warner-bros-slate-bomb-1237244431/",
+          "summary": "Skydance-Co-CEOs David Ellison und Ynon Kreiz kritisierten auf der UBS-Medienkonferenz erneut das von Warner Bros übernommene Filmslate, das aufgrund von Flops wie „Digger\" und „The Bride\" einen EBITDA-Gegenwind von 200 Mio. Dollar im Q4 verursachen soll. Gleichzeitig betonten sie das Wachstumspotenzial mit 30 geplanten Filmen für das kommende Jahr und verwiesen darauf, dass das Paramount-Slate im ersten Betriebsjahr rund 500 Mio. Dollar mehr einspielen werde. Als zentralen Fehler der vorherigen Warner-Führung (De Luca und Abdy) nannte Ellison die mangelnde Disziplin bei der Abstimmung von Budgets auf",
           "score": 9
         },
         {
           "source": "Deadline",
-          "title": "Taylor Sheridan & Ron Howard To Urge Congress To Quickly Pass Federal Tax Incentive; Set To Testify Hearing This Week",
-          "link": "https://deadline.com/2026/12/federal-film-tax-backers-testimony-cost-1237243425/",
-          "summary": "Prominente Hollywood-Vertreter wie Taylor Sheridan, Ron Howard, Jeremy Renner und SAG-AFTRA-Chef Sean Astin sagen am 10. Dezember vor dem House Ways and Means Committee aus, um den Kongress zur schnellen Verabschiedung des Motion Picture, Television, and Entertainment Revitalization Act zu bewegen. Die Gesetzesinitiative stockt jedoch, da ein vom Cato Institute geschätztes Kostenvolumen von 33 bis 49 Milliarden Dollar über zehn Jahre bei einigen Abgeordneten Bedenken auslöst – insbesondere mit Blick auf Haushaltsbelastungen und regionale Wettbewerbsvorteile für industriestarke Bundesstaaten. Eine offizielle Kostenschätz",
-          "score": 7
-        },
-        {
-          "source": "Deadline",
-          "title": "Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players",
-          "link": "https://deadline.com/2026/12/netflix-ted-sarandos-praises-peter-rice-pam-abdy-mike-deluca-1237243295/",
-          "summary": "Netflix-Co-CEO Ted Sarandos lobte in seltenen öffentlichen Äußerungen beim UBS-Medienkongress die neuen Führungskräfte Peter Rice (Content Chief) sowie Pam Abdy und Michael De Luca (ehemalige Warner-Bros.-Filmchefs), die ein neues Produktionslabel starten sollen, und betonte ihren guten Geschmack sowie ihre engen Talentbeziehungen. Die Personalien folgen auf tiefgreifende Umbrüche: Netflix entließ im Oktober rund 1.000 Mitarbeiter sowie Content-Chefin Bela Bajaria und Filmchef Dan Lin, während schwächelndes Engagement und durchwachsene Quartalszahlen die Aktie belasteten.",
-          "score": 10
-        },
-        {
-          "source": "Deadline",
-          "title": "Deadline Launches Its Contenders Film Documentary Streaming Site",
-          "link": "https://deadline.com/2026/12/contenders-film-documentary-streaming-site-launch-1237243218/",
-          "summary": "Deadline hat am Montag die Streaming-Plattform für sein Contenders Film Documentary-Event gestartet, das am 6. Dezember als virtuelle Panel-Veranstaltung stattfand und sieben nonfiktionale Filme der Awards-Saison präsentierte. Zu den vorgestellten Werken zählten Features wie „Andre Is An Idiot“ und „Robert Richardson: The White Devil“ sowie mehrere Kurzfilme, begleitet von Filmemachern und Protagonisten wie Liz Garbus und Evgeny Afineevsky. Die Veranstaltung bildete gemeinsam mit dem Contenders Film International einen Doubleheader am Wochenende.",
-          "score": 7
-        },
-        {
-          "source": "Deadline",
-          "title": "Netflix’s Ted Sarandos On “Unfilled Demand” Of Cliff Booth & What Streamer Doesn’t Know About The 45-Day Window",
-          "link": "https://deadline.com/2026/12/netflix-ted-sarandos-cliff-booth-box-office-bomb-windows-1237243134/",
-          "summary": "Netflix-Co-CEO Ted Sarandos verteidigte auf der UBS-Konferenz die schwache Kinoauswertung von „The Further Mis-Adventures of Cliff Booth“ (nur 9 Mio. $ weltweit bei 120 Mio. $ Budget), indem er auf „unerfüllte Nachfrage“ verwies, die ab dem 23. Dezember über Streaming bedient werde. Trotz zunehmender Annäherung an das Kino – darunter 45-Tage-Fenster für kommende Filme, die Einstellung von Peter Rice sowie ein Produktionsdeal mit De Luca und Abdy – betont Sarandos, dass jeder Netflix-Film primär für die Plattform produziert werde. Branchenexperten kritisieren hingegen, dass der Streamer mit der begrenzten Auswertung",
+          "title": "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot",
+          "link": "https://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/",
+          "summary": "Jordan Peeles neues, noch unbetiteltes Filmprojekt geht bei Universal Pictures in Produktion, mit geplantem Drehstart im Sommer 2027; Peele schreibt, inszeniert und produziert über seine Monkeypaw Productions. Der Film, an dem Peele drei Jahre lang gearbeitet hat, dreht sich um drei Frauen in ihren Zwanzigern, wobei noch keine Darsteller besetzt sind. Es ist die vierte Zusammenarbeit zwischen Peele und Universal nach „Get Out“ (2017), „Us“ (2019) und „Nope“ (2022).",
           "score": 7
         },
         {
           "source": "Hollywood Reporter",
-          "title": "Hollywood Heavyweights to Testify Before Congress About Federal Film and TV Credit",
-          "link": "https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-jeremy-renner-to-speak-with-congress-push-for-federal-film-and-tax-credit-1236771114/",
-          "summary": "Hollywood-Größen wie Taylor Sheridan, Jeremy Renner, Ron Howard und Gewerkschaftsvertreter Sean Astin werden am Donnerstag vor dem House Ways & Means Committee aussagen, um für den Motion Picture, Television, and Entertainment Revitalization Act zu werben – einen bundesweiten Steueranreiz für Film- und TV-Produktionen. Die von Präsident Trump und einer überparteilichen Koalition unterstützte Gesetzgebung soll der Abwanderung von Produktionen ins Ausland entgegenwirken, wobei die kurz vor der Haushaltsfrist angesetzte Anhörung jedoch keine Garantie für eine Abstimmung in diesem Jahr darstellt.",
+          "title": "FIFA Whistleblower Drama, Four Loko and Netflix Origin Stories Among the 2026 Black List",
+          "link": "https://www.hollywoodreporter.com/news/general-news/fifa-whistleblower-four-loko-and-netflix-origin-story-among-the-2026-black-list-1236770992/",
+          "summary": "Die Black List 2026 – das jährliche Ranking der besten unverfilmten Hollywood-Drehbücher – wird von Ian Shorrs Vampir-Thriller „71 Minutes to Sunrise\" angeführt und umfasst thematisch vielfältige Stoffe von realen Dramen wie der Netflix-Entstehungsgeschichte und dem FIFA-Whistleblower-Drama bis zu romantischen Erzählungen. Insgesamt stimmten 376 Film-Executives und Produzenten über Drehbücher ab, die nicht vor dem 31. Dezember in Produktion gehen. Laut Gründer Franklin Leonard spiegelt die Auswahl aktuelle gesellschaftliche Themen wider, darunter die Angst vor lange verborgenem Übel und die Sorge über übermächtige Akteure, die eig",
           "score": 7
         },
         {
           "source": "Hollywood Reporter",
-          "title": "Ted Sarandos Previews Netflix’s Theatrical Year, Says ‘Narnia’ and ‘Charlie’ Mark “Important” Experiment",
-          "link": "https://www.hollywoodreporter.com/business/business-news/ted-sarandos-netflix-theatrical-cliff-boothai-pam-mike-hire-1236770969/",
-          "summary": "Netflix-Co-CEO Ted Sarandos kündigte auf der UBS-Medienkonferenz ein „wichtiges Jahr“ für die Kino-Experimente des Streamers an, bei dem die Filme „Narnia“ und „Charlie“ eine zentrale Rolle spielen. Zugleich betonte er die Bedeutung des neu verpflichteten Peter Rice sowie der ehemaligen Warner-Bros.-Filmchefs Pamela Abdy und Mike De Luca, die künftig über ein eigenes Label mehrere Filme pro Jahr entwickeln und veröffentlichen sollen. Sarandos hob dabei hervor, dass tiefe Talentbeziehungen und gute kreative Rahmenbedingungen – nicht allein hohe Budgets – entscheidend für den Erfolg seien.",
+          "title": "The Rebirth of Sofia Wylie: How ‘The Body’ Helped the Actress Leave Child Stardom Behind",
+          "link": "https://www.hollywoodreporter.com/tv/tv-features/sofia-wylie-feature-interview-the-body-1236771691/",
+          "summary": "Sofia Wylie, bekannt aus diversen Disney-Produktionen wie \"Andi Mack\" und \"High School Musical: The Musical: The Series\", übernimmt in Netflix' Coming-of-Age-Drama \"The Body\" die Rolle der Grace und sieht darin einen wichtigen Schritt in der Loslösung von ihrer Kinderstar-Vergangenheit. Trotz ihres Tanzhintergrunds ist ihre Figur in der ersten Staffel – die sich um religiöse Massenhysterie im Umfeld eines Highschool-Tanzteams dreht – größtenteils bewusstlos und hat begrenzte Screentime, bleibt aber zentral für die Handlung. Die bereits bestätigte zweite Staffel wird Grace' Rolle deutlich ausweiten, wobei Wylie auf das Drehbu",
+          "score": 9
+        },
+        {
+          "source": "Hollywood Reporter",
+          "title": "Streaming Users Are Really Settling Into Their Subscription Choices",
+          "link": "https://www.hollywoodreporter.com/business/business-news/streaming-subscription-signups-churn-fall-2026-data-update-1236771905/",
+          "summary": "Laut Daten des Marktforschungsunternehmens Antenna gewinnen Premium-SVOD-Plattformen in diesem Herbst weniger Neukunden (Rückgang der Anmeldungen um 9 Prozent im Jahresvergleich für September/Oktober), halten ihre bestehenden Abonnenten jedoch besser – die Churn-Rate sank im Oktober auf 4,3 Prozent, den niedrigsten Wert für diesen Monat seit drei Jahren. Die Herbstperiode (September–Dezember) bleibt entscheidend, da sie durch Black-Friday-Week und exklusive NFL-Übertragungen 40 Prozent der jährlichen Neuzugänge generiert. Apple TV sticht dabei hervor: „Ted Lasso“ Staffel 4 brachte 3,5 Millionen Anm",
           "score": 10
         },
         {
           "source": "Variety",
-          "title": "Ron Howard, Taylor Sheridan, Sean Astin and Jeremy Renner to Testify in Front of Congress About Hollywood Tax Credit",
-          "link": "https://variety.com/2026/film/news/ron-howard-taylor-sheridan-sean-astin-hollywood-tax-credit-congress-1236967812/",
-          "summary": "Vor dem House Ways and Means Committee sollen Ron Howard (DGA), Sean Astin (SAG-AFTRA-Präsident), Taylor Sheridan und Jeremy Renner am Donnerstag zugunsten eines geplanten bundesweiten Steueranreizes von 20–30 % für Film- und TV-Produktionen aussagen, der die Abwanderung von Produktionen ins Ausland verhindern soll. Der überparteilich von über 100 Abgeordneten unterstützte Gesetzentwurf wird durch Trumps Rückhalt sowie die Lobbyarbeit der Hollywood-Gewerkschaften (DGA, SAG-AFTRA, IATSE) und der MPA vorangetrieben. Angesichts der nur noch zweiwöchigen Lame-Duck-Session wird die Zeit für eine Ver",
+          "title": "‘Never Stop Chasing’ Director and Star on Filming Intense Storm Chasing Doc: It’s the ‘Closest Anyone’s Ever Been’ to a Tornado",
+          "link": "https://variety.com/2026/film/news/never-stop-chasing-documentary-1236969070/",
+          "summary": "Der Dokumentarfilm „Never Stop Chasing\" von Regisseur Ken Cole porträtiert den Sturmjäger Reed Timmer, mit dem Cole bereits 2003 während des Meteorologiestudiums an der University of Oklahoma zusammenarbeitete. Für die Aufnahmen nutzte Timmer das von ihm entwickelte gepanzerte Fahrzeug „Dominator 3\", das Windgeschwindigkeiten von bis zu 190 Meilen pro Stunde standhält und wissenschaftliche Tornado-Daten erfasst. Die Herausforderung bestand laut Cole darin, mit nur einer Chance die unvorhersehbaren Tornados einzufangen und Timmers Vorgehen möglichst authentisch zu dokumentieren.",
           "score": 8
         },
         {
           "source": "Variety",
-          "title": "Netflix’s Ted Sarandos on Why He Hired Pamela Abdy and Michael De Luca, Where Streamer Sees Value of AI, Slowdown of Viewer Engagement and More",
-          "link": "https://variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711/",
-          "summary": "Netflix co-CEO Ted Sarandos erklärte auf der UBS Global Media and Communications Conference 2026, dass er die ehemaligen Warner-Bros.-Pictures-Chefs Pamela Abdy und Michael De Luca aufgrund ihres „großartigen Geschmacks“ und ihrer exzellenten Beziehungen zu Top-Kreativen verpflichtet hat, insbesondere mit Blick auf Netflix' Fokus auf originelle Filme statt IP-lastige Produktionen. Daneben äußerte sich Sarandos zu weiteren Themen wie dem Stellenwert von KI beim Streamingdienst und einer Verlangsamung des Zuschauerengagements.",
-          "score": 10
-        },
-        {
-          "source": "Variety",
-          "title": "David Harbour Joins Curry Barker’s ‘Anything But Ghosts’",
-          "link": "https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984/",
-          "summary": "David Harbour schließt sich der Besetzung von Curry Barkers Horror-Komödie „Anything But Ghosts\" an, dem Nachfolger von „Obsession\", der von Blumhouse, Spooky Pictures und Divide/Conquer produziert wird und für Mai 2027 bei Focus Features geplant ist. Zum Cast gehören zudem Matthew Lillard, Aaron Paul, Bryce Dallas Howard und Violet McGraw, während Barker und Cooper Tomlinson als falsche Geisterjäger die Hauptrollen spielen und das Drehbuch verfassten. Harbour und Barker erhielten zudem Golden-Globe-Nominierungen für 2027, darunter drei für „Obsession\".",
+          "title": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Movie Budgets to ‘Addressable Audience’",
+          "link": "https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/",
+          "summary": "Skydance-CEO David Ellison kritisierte auf der UBS-Medienkonferenz, dass Warner Bros. und Paramount Filmbudgets nicht ausreichend an der tatsächlich erreichbaren Zielgruppe ausgerichtet hätten, und kündigte für das fusionierte Unternehmen mehr budgetäre Disziplin an. Diese Strategie habe laut Ellison bereits bei Paramount die Profitabilität deutlich gesteigert und solle nun auf das Gesamtunternehmen übertragen werden. Für 2027 plant Skydance Content-Ausgaben von rund 30 Milliarden Dollar.",
           "score": 10
         }
       ]
