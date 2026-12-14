@@ -1,63 +1,14 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "articles": [
         {
-          "source": "DWDL",
-          "title": "Rechte zu teuer: RTL zieht sich aus der Formel 1 zurück",
-          "link": "https://www.dwdl.de/nachrichten/108947/rechte_zu_teuer_rtl_zieht_sich_aus_der_formel_1_zurueck/",
-          "summary": "RTL Deutschland zieht sich aufgrund der auf über 100 Millionen Euro pro Saison gestiegenen Rechtekosten aus der Formel 1 zurück, womit die Motorsport-Königsklasse ab 2028 weder bei RTL noch bei Sky zu sehen sein wird. Für 2027 bleibt die gewohnte Aufteilung zunächst bestehen, wobei eine gemeinsame Produktion beider Sender zur Kostensenkung geplant ist. Offen bleibt, welcher Anbieter – möglicherweise ein Streaming-Riese – die Rechte ab 2028 übernehmen wird.",
-          "score": 8
-        },
-        {
-          "source": "DWDL",
-          "title": "Das ZDF muss 2027 rund 60 Millionen Euro einsparen",
-          "link": "https://www.dwdl.de/nachrichten/108933/das_zdf_muss_2027_rund_60_millionen_euro_einsparen/",
-          "summary": "Das ZDF muss im Jahr 2027 rund 60 Millionen Euro einsparen, da erwartete Mehreinnahmen durch gestiegene Haushaltszahlen voraussichtlich ausbleiben und gleichzeitig knapp 30 Millionen Euro an Werbe- und Sponsoringerträgen wegfallen. Intendant Norbert Himmler reagiert mit einer vorsorglichen Haushaltssperre auf der Aufwandsseite und kündigt weitere strukturelle Verschlankungen sowie konsequente Ausgabenpriorisierung an. Als zusätzliches \"Damoklesschwert\" gilt die weiterhin ungewisse Beitragserhöhung auf 18,64 Euro, über die das Bundesverfassungsgericht noch nicht entschieden hat.",
+          "source": "kress",
+          "title": "Alena Dörfler soll beim RBB Innovationen vorantreiben Grimme Online Award, eigene Produktionsfirma,...",
+          "link": "https://kress.de/news/beitrag/157884-von-karakaya-talk-zur-programmstrategie-alena-doerfler-soll-beim-rbb-innovationen-vorantreiben.html",
+          "summary": "Alena Dörfler (39) wechselt von Radio Bremen zum RBB und übernimmt dort die Leitung des Bereichs Programmentwicklung und Innovation als Nachfolgerin von Torsten Amarell. Die Grimme-Online-Award-Preisträgerin und Gründerin der Produktionsfirma Her Produktion soll Portfoliomanagement sowie Programmstrategie verantworten und Innovationen bei Formaten, Ausspielwegen und Technologien vorantreiben. Mit ihrer Berufung schließt der RBB die Neuaufstellung seiner zweiten Führungsebene unterhalb des Direktoriums ab.",
           "score": 7
-        },
-        {
-          "source": "DWDL",
-          "title": "GWB-Novelle: Viel Zustimmung, aber auch Kritik vom VAUNET",
-          "link": "https://www.dwdl.de/nachrichten/108931/gwbnovelle_viel_zustimmung_aber_auch_kritik_vom_vaunet/",
-          "summary": "Der Bundestag hat die 12. GWB-Novelle verabschiedet, die privaten Medien künftig mehr Spielraum für wirtschaftliche Kooperationen bei Infrastruktur und Vermarktung einräumt – redaktionelle Zusammenarbeit bleibt ausgenommen – und das Bundeskartellamt zur stärkeren Berücksichtigung digitaler Angebote und Big-Tech-Wettbewerber verpflichtet. Der VAUNET begrüßt die Reform als \"wichtigen Schritt\" und sieht zentrale Forderungen wie die Gleichstellung von Presse und privatem Rundfunk aufgegriffen, kritisiert jedoch, dass die Novelle bei der Fusionskontrolle \"hinter den marktlichen Anforderungen\" zurückbleibe.",
-          "score": 7
-        },
-        {
-          "source": "Deadline",
-          "title": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
-          "link": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-          "summary": "Das Los Angeles-basierte Filmfestival Beyond Fest hat sich öffentlich gegen KI-generierte Filme positioniert und erklärt, man würde lieber schließen als „kreativen Diebstahl, der als ‚AI-Filmmaking' verpackt wird\" zu unterstützen. Die Stellungnahme erfolgt vor dem Hintergrund wachsender Branchendebatten über Urheberrechtsverletzungen und Arbeitsplatzverluste durch KI, während prominente Regisseure wie Fincher, Soderbergh und Scorsese den Einsatz der Technologie zunehmend normalisieren.",
-          "score": 8
-        },
-        {
-          "source": "Hollywood Reporter",
-          "title": "James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal",
-          "link": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/",
-          "summary": "James Cameron hat öffentlich einen Artikel von The Wrap zurückgewiesen, der nach seinem Film- und TV-Deal mit Skydance von einem Zerwürfnis mit Disney und insbesondere mit 20th-Produktionschef Steve Asbell berichtete. In einem Statement auf X bezeichnete Cameron die Darstellung als faktenfrei und betonte seine weiterhin exzellente Arbeitsbeziehung zu Asbell, unter anderem bei den Avatar-Filmen sowie dem neuen Fox/Hulu-Projekt „Painter“. Der Skydance-Deal betreffe ausschließlich seine Nicht-Avatar-Projekte, wobei Cameron kritisierte, dass vor der Veröffentlichung niemand mit ihm gesprochen habe.",
-          "score": 7
-        },
-        {
-          "source": "Variety",
-          "title": "David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears?",
-          "link": "https://variety.com/2026/film/columns/david-fincher-is-now-the-ai-whipping-boy-1236969993/",
-          "summary": "Variety-Chefkritiker Owen Gleiberman thematisiert in seiner Kolumne, wie Regisseur David Fincher mit seinem Projekt „Cliff Booth\" zur Zielscheibe der Kritik an KI im Film geworden ist, und hinterfragt, ob er dabei lediglich als Sündenbock für die generellen Ängste der Branche dient. Anhand einer persönlichen Anekdote über autonomes Fahren argumentiert er, dass sich die Gesellschaft – wie bei früheren technologischen Umbrüchen – an KI gewöhnen werde, betont jedoch deren zugleich wundersames wie gefährliches und revolutionäres Potenzial.",
-          "score": 7
-        },
-        {
-          "source": "Variety",
-          "title": "James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’",
-          "link": "https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
-          "summary": "James Cameron hat Berichte über ein angespanntes Verhältnis zu Disney zurückgewiesen und betont, dass sein neuer Overall-Deal mit Skydance ausschließlich seine Nicht-Avatar-Projekte betrifft und nicht auf Konflikten mit 20th-Century-Studios-Produktionschef Steve Asbell beruht. In einem Statement auf X bezeichnete Cameron den zugrundeliegenden TheWrap-Artikel als faktenfrei und hob sein weiterhin gutes Arbeitsverhältnis zu Disney hervor. Zugleich bekräftigte er, die „Avatar“-Saga fortzusetzen, „wenn die Zeit reif ist“.",
-          "score": 8
-        },
-        {
-          "source": "Variety",
-          "title": "‘The Murder of JonBenét Ramsey’ Creator on Wanting to Speak With the Family, That Final Scene and Editing Out the Burke Ramsey Theory",
-          "link": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-creator-editing-out-burke-ramsey-theory-1236968374/",
-          "summary": "Die Netflix-Limited-Series „The Murder of JonBenét Ramsey\" von Showrunner Richard LaGravenese re-examiniert den ungelösten Mordfall von 1996 über sechs Episoden (ursprünglich acht bestellt und gedreht) und fokussiert dabei die Auswirkungen auf die Familie Ramsey sowie den medialen Rummel. Das Projekt wurde ursprünglich von Paramount+ geordert, dann vom Skydance-eigenen Network fallengelassen und schließlich von Netflix übernommen. In dem Interview thematisiert LaGravenese seinen Wunsch nach einem Dialog mit der Familie sowie die redaktionelle Entscheidung, die Burke-Ramsey-Täterschaftstheorie herauszuschneiden.",
-          "score": 8
         }
       ]
     }
