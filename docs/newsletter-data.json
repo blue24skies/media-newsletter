@@ -1,13 +1,90 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "articles": [
         {
+          "source": "DWDL",
+          "title": "MDR und BR kürzen Ausgaben für 2027 um etliche Millionen",
+          "link": "https://www.dwdl.de/nachrichten/108969/mdr_und_br_kuerzen_ausgaben_fuer_2027_um_etliche_millionen/",
+          "summary": "BR und MDR haben ihre Wirtschaftspläne für 2027 unter erheblichem Sparzwang verabschiedet: Der BR rechnet mit Gesamterträgen von 1,22 Milliarden Euro und einem Fehlbetrag von 17,5 Millionen Euro, der aus eingeplanten Rückstellungen ausgeglichen werden soll. Angesichts der weiterhin ausbleibenden Rundfunkbeitragserhöhung senkte der BR seinen Etat für 2027 zusätzlich um 22 Millionen Euro – ergänzend zu bereits geplanten Einsparungen von 280 Millionen Euro in der laufenden Beitragsperiode bis Ende 2028.",
+          "score": 7
+        },
+        {
+          "source": "DWDL",
+          "title": "HR-Intendant sieht weiter \"herausfordernde finanziellen Lage\"",
+          "link": "https://www.dwdl.de/nachrichten/108940/hrintendant_sieht_weiter_herausfordernde_finanziellen_lage/",
+          "summary": "Trotz eines für 2027 geplanten Überschusses von 29 Millionen Euro bleibt die finanzielle Lage des Hessischen Rundfunks laut Intendant Florian Hager herausfordernd. Der Überschuss ändere nichts an der grundsätzlich angespannten Haushaltssituation des Senders.",
+          "score": 9
+        },
+        {
           "source": "kress",
-          "title": "Alena Dörfler soll beim RBB Innovationen vorantreiben Grimme Online Award, eigene Produktionsfirma,...",
-          "link": "https://kress.de/news/beitrag/157884-von-karakaya-talk-zur-programmstrategie-alena-doerfler-soll-beim-rbb-innovationen-vorantreiben.html",
-          "summary": "Alena Dörfler (39) wechselt von Radio Bremen zum RBB und übernimmt dort die Leitung des Bereichs Programmentwicklung und Innovation als Nachfolgerin von Torsten Amarell. Die Grimme-Online-Award-Preisträgerin und Gründerin der Produktionsfirma Her Produktion soll Portfoliomanagement sowie Programmstrategie verantworten und Innovationen bei Formaten, Ausspielwegen und Technologien vorantreiben. Mit ihrer Berufung schließt der RBB die Neuaufstellung seiner zweiten Führungsebene unterhalb des Direktoriums ab.",
+          "title": "In der Rundfunkkommission sitzt nun jemand, der das System abschaffen will NRW-Medienminister...",
+          "link": "https://kress.de/news/beitrag/157892-liminski-ueber-siegmunds-afd-regierung-in-der-rundfunkkommission-sitzt-nun-jemand-der-das-system-abschaffen-will.html",
+          "summary": "NRW-Medienminister Nathanael Liminski (CDU) warnt, dass die AfD-Regierung in Sachsen-Anhalt die bisherige Länderkonsens-Arbeit in der Rundfunkkommission grundlegend verändere, da erstmals ein Akteur beteiligt sei, der den öffentlich-rechtlichen Rundfunk nicht reformieren, sondern abschaffen wolle. Fernsehrat, Verwaltungsrat und Intendant des ZDF positionieren sich mit einer „Mainzer Erklärung zur Rundfunkfreiheit“ gegen die geplante Kündigung der Medienstaatsverträge, auch der DJV fordert den Landtag zur Zurückweisung des AfD-Antrags auf.",
+          "score": 7
+        },
+        {
+          "source": "meedia",
+          "title": "Performance-Werbung im TV und CTV DAZN und lead link haben nachgemessen: Streaming-Spots wirken...",
+          "link": "https://meedia.de/news/beitrag/25652-dazn-und-lead-link-haben-nachgemessen-streaming-spots-wirken.html",
+          "summary": "DAZN und der Performance-Spezialist lead link haben seit 2022 rund 250 gemeinsame Kampagnen ausgewertet und messen dabei die unmittelbare Wirkung einzelner Werbespots im Sportstreaming, indem sie Website-Traffic-Veränderungen der Werbekunden in Echtzeit mit den Ausstrahlungszeitpunkten abgleichen. Die Analyse zeigt, dass insbesondere Spots während Fußball-Liveübertragungen stark wirken – in einem Beispiel aus einer Bundesliga-Partie stieg der Websitebesuch des Werbekunden unmittelbar nach dem Spot auf nahezu das Fünffache des Durchschnittswerts.",
+          "score": 8
+        },
+        {
+          "source": "Guardian Media",
+          "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+          "link": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+          "summary": "Die AfD-geführte Landesregierung in Sachsen-Anhalt leitete am Donnerstag erste Schritte zur Kündigung des Staatsvertrags mit dem regionalen öffentlich-rechtlichen Rundfunk ein. Dies markiert einen bedeutsamen Vorstoß der Rechtsaußen-Partei gegen das öffentlich-rechtliche Mediensystem Deutschlands und könnte weitreichende Folgen für die Finanzierung und Struktur des regionalen Rundfunks haben.",
+          "score": 7
+        },
+        {
+          "source": "Guardian Media",
+          "title": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
+          "link": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+          "summary": "MLS-Commissioner Don Garber bezeichnet den Erwerb der US-Übertragungsrechte für die Weltmeisterschaft durch Netflix als Paradebeispiel für das zunehmend „disruptive\" Umfeld im Sport-Mediengeschäft. Der Deal unterstreicht den wachsenden Einfluss von Streaming-Plattformen wie Netflix und Apple auf den traditionell von klassischen Rundfunkanstalten dominierten Markt für Sportübertragungsrechte.",
+          "score": 7
+        },
+        {
+          "source": "Guardian Media",
+          "title": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
+          "link": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+          "summary": "Andy Burnham hat eine mögliche „Netflix-Steuer\" zur Finanzierung der BBC kategorisch ausgeschlossen und bekräftigt stattdessen sein Bekenntnis zum Prinzip der nutzerfinanzierten Rundfunkgebühr. Eine Ausweitung der Lizenzgebühr auf kommerzielle Streaming-Dienste wie Netflix kommt für ihn damit nicht infrage.",
+          "score": 7
+        },
+        {
+          "source": "Deadline",
+          "title": "Urgent Care: WBTV Takes ‘The Pitt’ Dispute To California Supreme Court To Halt Crichton Estate Trial Bid",
+          "link": "https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/",
+          "summary": "Warner Bros Television (nun im Besitz von Skydance) hat vor dem California Supreme Court eine Revision beantragt, um einen Prozess im Rechtsstreit mit dem Nachlass von Michael Crichton über die Serie „The Pitt\" zu verhindern, nachdem ein Berufungsgericht zuvor einstimmig zugunsten der Crichton-Vertreter entschieden hatte. Der Crichton-Nachlass wirft der Noah-Wyle-Serie vor, ein Plagiat von „ER\" zu sein, während WBTV – vertreten durch Staranwalt Theodore Boutrous Jr. – auf der Originalität der Show beharrt und die Ablehnung seines Anti-SLAPP-Antrags angreift. WBTV argumentiert, die Entscheidung des Berufungsgerichts habe eine zwing",
+          "score": 7
+        },
+        {
+          "source": "Deadline",
+          "title": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+          "link": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
+          "summary": "HBO entwickelt unter Leitung von Francesca Orsi (President, HBO Drama Series and Films) eine neue Star-Trek-Serie, die erstmals bei HBO statt bei Paramount+ angesiedelt wäre – eine Folge von Paramounts 110-Milliarden-Dollar-Übernahme von Warner Bros. Discovery und der Neuausrichtung der IP unter dem Kreativteam um Casey Bloys. Für das neue Projekt werden derzeit überwiegend etablierte Autoren angesprochen, während langjähriger Franchise-Steward Alex Kurtzman, der CBS Studios nach 15 Jahren verlässt, nicht an den Gesprächen beteiligt ist. CBS Studios, das die TV-Rechte an Star Trek kontrolliert, war bislang nicht eingebunden, soll a",
+          "score": 7
+        },
+        {
+          "source": "Deadline",
+          "title": "Alex Kurtzman Leaving CBS Studios After 15 Years & 8 ‘Star Trek’ Series As He Eyes Next Chapter",
+          "link": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/",
+          "summary": "Alex Kurtzman verlässt nach 15 Jahren und einem zuletzt neunstelligen Overall-Deal die CBS Studios zum Jahresende und beendet damit seine Rolle als treibende Kraft hinter dem Star-Trek-Universum auf Paramount+. Der Produzent befindet sich bereits in fortgeschrittenen Verhandlungen über einen neuen Film- und TV-Deal bei einem anderen Unternehmen und will sich kreativ über Star Trek sowie das Fernsehen hinaus erweitern. Unter seiner Führung entstanden ab 2017 acht Star-Trek-Serien, darunter Discovery, Picard und Lower Decks.",
+          "score": 9
+        },
+        {
+          "source": "Hollywood Reporter",
+          "title": "Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process",
+          "link": "https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/",
+          "summary": "Warner Bros. Television ersucht den kalifornischen Supreme Court um Überprüfung eines Urteils, das die Abweisung einer Klage des Nachlasses von Michael Crichton ablehnte, der die Serie „The Pitt“ als unerlaubtes Remake von „ER“ ansieht. Das Studio argumentiert, dass eine Fortsetzung des Verfahrens weitreichende Folgen für die gesamte Branche hätte, da nahezu jede neue Produktion künftig ähnlichen Plagiatsklagen ausgesetzt sein könnte. WBTV warnt, solche Rechtsstreitigkeiten – selbst bei aussichtslosen Ansprüchen – könnten den kreativen Prozess in Hollywood hemmen und Künstler sowie Produzenten zur Selbstzensur verleiten.",
+          "score": 7
+        },
+        {
+          "source": "Variety",
+          "title": "Warner Bros. Urges California Supreme Court to Overturn ‘Pitt’ Decision",
+          "link": "https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/",
+          "summary": "Warner Bros. Television hat den California Supreme Court aufgefordert, eine einstimmige Berufungsentscheidung aufzuheben, die es dem Nachlass von Michael Crichton erlaubt, Klage wegen der angeblich unautorisierten „ER\"-Neuauflage „The Pitt\" einzureichen. Das Studio warnt, das Urteil setze einen gefährlichen Präzedenzfall und könne durch die Androhung kostspieliger Rechtsstreitigkeiten den kreativen Prozess in Hollywood hemmen. Crichtons Erben argumentieren, „The Pitt\" sei ursprünglich als „ER\"-Fortsetzung konzipiert und erst kurzfristig umbenannt worden, um Zahlungen an den Nachlass zu vermeiden.",
           "score": 7
         }
       ]
