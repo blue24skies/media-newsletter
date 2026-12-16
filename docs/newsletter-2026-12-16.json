@@ -3,86 +3,205 @@
   "articles": [
     {
       "source": "DWDL",
-      "title": "So wichtig sind die RTLzwei-Inhalte für RTL+",
-      "link": "https://www.dwdl.de/zahlenzentrale/108983/so_wichtig_sind_die_rtlzweiinhalte_fuer_rtl/",
-      "summary": "RTLzwei-Inhalte erzielten im November ein Streaming-Nutzungsvolumen von 1,072 Milliarden Minuten bei RTL+ und machen damit rund ein Fünftel der gesamten RTL+-Nutzung aus. Dies unterstreicht die wachsende strategische Bedeutung von RTLzwei als Content-Lieferant für die Streaming-Plattform.",
-      "score": 10
+      "title": "TV-Vermarkter schwächeln und ziehen Gesamtmarkt ins Minus",
+      "link": "https://www.dwdl.de/nachrichten/108993/tvvermarkter_schwaecheln_und_ziehen_gesamtmarkt_ins_minus/",
+      "summary": "Der deutsche Brutto-Werbemarkt rutschte im November 2026 mit 3,88 Milliarden Euro um 0,9 Prozent ins Minus – erstmals seit Juli –, maßgeblich getrieben durch die Schwäche des Fernsehens (-4,4 Prozent), wobei auch die großen Vermarkter Ad Alliance (-5,7 Prozent) und Seven.One Media (-5,1 Prozent) überdurchschnittlich verloren. Während Radio (-2,4 Prozent) und überraschend die Außenwerbung (-1,6 Prozent) ebenfalls nachgaben, legten Zeitungen (+4,7 Prozent) und insbesondere die klassischen Online-Vermarkter (+10,2 Prozent, 595 Millionen Euro) zu. Im Gesamtjahr liegen die",
+      "score": 7
     },
     {
       "source": "DWDL",
-      "title": "\"Wetten, dass..?\" stark - doch eine Uralt-Sitcom siegt überraschend",
-      "link": "https://www.dwdl.de/zahlenzentrale/108977/wetten_dass_stark__doch_eine_uraltsitcom_siegt_ueberraschend/",
-      "summary": "\"Wetten, dass..?\" erzielte in Kalenderwoche 49 eine Streaming-Nettoreichweite von 2,572 Millionen Personen im ZDF-Portal und kam nach zehn Tagen auf 2,38 Millionen Views sowie eine durchschnittliche Sehbeteiligung von 0,568 Millionen. Überraschend landet die Show im Ranking der reichweitenstärksten Streaming-Programmmarken dennoch nur auf Platz 2 – angeführt wird die Liste von der Sitcom \"Two and a half Men\" bei Prime Video, deren Nettoreichweite von zuvor 0,757 auf ebenfalls 2,572 Millionen sprang, ohne dass Amazon eine besondere Bewerbung dafür ausmachen kann.",
+      "title": "MDR-Intendant warnt vor \"Axt an Grundpfeiler der Demokratie\"",
+      "link": "https://www.dwdl.de/nachrichten/108996/mdrintendant_warnt_vor_axt_an_grundpfeiler_der_demokratie/",
+      "summary": "MDR-Intendant warnt vor den Plänen der AfD zum öffentlich-rechtlichen Rundfunk und bezeichnet diese als \"Axt an einem Grundpfeiler der Demokratie\". Ein freier und unabhängiger Rundfunk sei zentraler Bestandteil der demokratischen Grundordnung.\n\n*Hinweis: Der bereitgestellte Volltext ist fragmentarisch und unvollständig, weshalb diese Zusammenfassung auf begrenzten Informationen basiert.*",
+      "score": 8
+    },
+    {
+      "source": "DWDL",
+      "title": "NDR lässt Microdrama im \"Großstadtrevier\" produzieren",
+      "link": "https://www.dwdl.de/nachrichten/108995/ndr_laesst_microdrama_im_grossstadtrevier_produzieren/",
+      "summary": "Der NDR produziert erstmals ein vertikales Microdrama mit 25 Folgen à 90 Sekunden, das in den Kulissen der ARD-Vorabendserie „Großstadtrevier“ entsteht und von der Produktionsfirma Letterbox umgesetzt wird. Damit reagiert der Sender auf den internationalen Hype um Vertical Dramas und erschließt sich das für Smartphone-Nutzung optimierte Kurzformat.",
+      "score": 8
+    },
+    {
+      "source": "DWDL",
+      "title": "Feste Quote für Info, Kultur und Bildung beim BR beschlossen",
+      "link": "https://www.dwdl.de/nachrichten/108989/feste_quote_fuer_info_kultur_und_bildung_beim_br_beschlossen/",
+      "summary": "Der Bayerische Landtag hat mit den Stimmen von CSU und Freien Wählern eine Neufassung des Bayerischen Rundfunkgesetzes verabschiedet, die neben der Umsetzung des Reformstaatsvertrags eine verbindliche Quote von 60 Prozent für Information, Bildung und Kultur im BR Fernsehen festschreibt. Nach starker Kritik des BR, der zunächst einen „rechtswidrigen Eingriff in die Rundfunkfreiheit“ monierte, wurden mehrere umstrittene Punkte abgeschwächt – etwa durch Ergänzung der ursprünglich reinen Informationsquote um Bildung und Kultur sowie die Entschärfung des geplanten Verbots, ein „politisches oder gesellschaftliches Gestaltungsziel“ zu verfolg",
+      "score": 7
+    },
+    {
+      "source": "DWDL",
+      "title": "Sachsen-Anhalt leitet Kündigung der Rundfunkstaatsverträge ein",
+      "link": "https://www.dwdl.de/nachrichten/108987/sachsenanhalt_leitet_kuendigung_der_rundfunkstaatsvertraege_ein/",
+      "summary": "Der Landtag von Sachsen-Anhalt hat sich erstmals in einem deutschen Landesparlament mit knapper Mehrheit (43 zu 39 Stimmen) durch AfD und BSW für die Kündigung des Medienstaatsvertrags und der Rundfunkstaatsverträge ausgesprochen, die sowohl öffentlich-rechtliche als auch private Medien betreffen würde. Die Kündigung ist jedoch noch nicht final, da hierfür ein gesondertes parlamentarisches Zustimmungsverfahren sowie eine vierwöchige Informationspflicht des Parlaments erforderlich sind – ein Punkt, der juristisch umstritten ist. Trotz des vorläufigen Charakters hat die Abstimmung eine erhebliche Signalwirkung für eine mögliche Neugestaltung des",
+      "score": 8
+    },
+    {
+      "source": "DWDL",
+      "title": "Voigt und Kretschmer wollen MDR \"reformieren statt abwickeln\"",
+      "link": "https://www.dwdl.de/nachrichten/108992/voigt_und_kretschmer_wollen_mdr_reformieren_statt_abwickeln/",
+      "summary": "Die CDU-Ministerpräsidenten Mario Voigt (Thüringen) und Michael Kretschmer (Sachsen) bekennen sich zum Fortbestand des MDR und wollen diesem mit einem Eckpunktepapier \"MDR 2030\" entgegentreten, nachdem AfD und BSW in Sachsen-Anhalt das Verfahren zur Kündigung der Staatsverträge (gültig zum 31.12.2029) eingeleitet haben. Die fünf geplanten Reformpunkte umfassen die Stärkung des Kernauftrags, eine schlankere Verwaltung mit Gehaltsdeckelung für Spitzenfunktionen, mehr regionale Präsenz, eine faire Länderbeteiligung sowie modernisierte Kontrollgremien. Kretschmer signalisiert dabei zugleich",
+      "score": 8
+    },
+    {
+      "source": "DWDL",
+      "title": "nordmedia baut Förderung um und will schneller entscheiden",
+      "link": "https://www.dwdl.de/nachrichten/108991/nordmedia_baut_foerderung_um_und_will_schneller_entscheiden/",
+      "summary": "Die nordmedia, Film- und Medienfördergesellschaft von Niedersachsen und Bremen, überarbeitet zum 1. Januar 2027 ihre Förderrichtlinien: Künftig sollen Förderentscheidungen in acht statt zwölf Wochen fallen, eine neue Paketförderung erlaubt die Bündelung von drei bis fünf Projekten, und erstmals eingeführte Mindestantragssummen (40.000 bis 100.000 Euro) sollen Mikroförderung vermeiden. Deutlich ausgeweitet wird zudem die Gamesförderung mit einer eigenständigen Richtlinie und Zuschüssen von bis zu 400.000 Euro für die Spieleproduktion.",
+      "score": 8
+    },
+    {
+      "source": "DWDL",
+      "title": "Prime Video bringt Comedy-Klassiker \"Schillerstraße\" zurück",
+      "link": "https://www.dwdl.de/nachrichten/108986/prime_video_bringt_comedyklassiker_schillerstrasse_zurueck/",
+      "summary": "Prime Video bringt 2027 den Impro-Comedy-Klassiker \"Schillerstraße\" mit acht Folgen zurück, produziert von Raab Entertainment und gedreht Anfang 2027 in den Kölner MMC-Studios. Das bewährte Grundprinzip der improvisierten Szenen mit Spielleiter-Anweisungen via Knopf im Ohr bleibt erhalten, wird aber durch eine folgenübergreifende Handlung mit Cliffhangern sowie zusätzliche Schauplätze außerhalb der Wohnung erweitert. Ein konkreter Veröffentlichungstermin steht noch nicht fest.",
       "score": 9
     },
     {
       "source": "DWDL",
-      "title": "Engelke und Pastewka melden sich Ende Januar zurück",
-      "link": "https://www.dwdl.de/nachrichten/108982/engelke_und_pastewka_melden_sich_ende_januar_zurueck/",
-      "summary": "Prime Video setzt die Comedy-Serie mit Anke Engelke und Bastian Pastewka fort: Ab dem 29. Januar 2027 stehen acht Folgen von \"Perfekt zusammen?!\" zum Abruf bereit, in denen das Paar nun die turbulenten Herausforderungen einer Patchwork-Familie meistert. Produziert wird die Fortsetzung erneut von der btf unter der Regie von Erik Haffner, mit Engelke und Pastewka auch als Executive Producer.",
+      "title": "\"Es ist der Versuch, eine Stimme der Öffentlichkeit auszuschalten\"",
+      "link": "https://www.dwdl.de/nachrichten/108980/es_ist_der_versuch_eine_stimme_der_oeffentlichkeit_auszuschalten/",
+      "summary": "Im Landtag von Sachsen-Anhalt zeichnet sich eine Mehrheit für den AfD-Antrag zur Kündigung sämtlicher Rundfunkstaatsverträge ab, nachdem das BSW seine Zustimmung signalisiert hat – der Beschluss würde die Landesregierung zunächst nur zu entsprechenden Verhandlungen auffordern. In einem gemeinsamen Statement warnen alle Intendantinnen und Intendanten von ARD, ZDF, Deutschlandradio und DW vor einem \"Angriff auf die gesamte Medienordnung\", dessen Folgen über den öffentlich-rechtlichen Rundfunk hinaus auch private Anbieter und die Kreativwirtschaft beträfen. Am stärksten wäre der MDR betroffen, der bei Umsetzung ab Ende",
       "score": 8
     },
     {
       "source": "DWDL",
-      "title": "RTL+ startet neue Serie \"Goethe vs. Schiller\" im Januar",
-      "link": "https://www.dwdl.de/nachrichten/108974/rtl_startet_neue_serie_goethe_vs_schiller_im_januar/",
-      "summary": "RTL+ startet am 21. Januar die sechsteilige historische Buddy-Comedy \"Goethe vs. Schiller\" mit Moritz Bleibtreu und David Kross in den Titelrollen, die als \"literarische Content Creator\" der Weimarer Klassik ein Dichterduell voller Eitelkeiten und heimlicher Bewunderung austragen. Neben dem Streaming-Start bei RTL+ und Sky zeigt RTL die ersten beiden Folgen im Free-TV ab 23:15 Uhr im Anschluss an eine Europa-League-Übertragung. Produziert wurde die Serie von Neuesuper, zur Besetzung gehören zudem Heike Makatsch, Jasmin Schwiers und Daniel Zillmann.",
+      "title": "Auch VAUNET warnt vor Kündigung von Staatsverträgen",
+      "link": "https://www.dwdl.de/nachrichten/108978/auch_vaunet_warnt_vor_kuendigung_von_staatsvertraegen/",
+      "summary": "Der Verband Privater Medien VAUNET warnt vor dem Vorhaben von AfD und BSW in Sachsen-Anhalt, sämtliche Medienstaatsverträge zu kündigen, da dies nicht nur den öffentlich-rechtlichen, sondern auch den privaten Rundfunk erheblich betreffen würde. VAUNET-Vorstandsvorsitzender Claus Grewenig verweist auf drohende Rechts- und Planungsunsicherheiten bei Zulassung, Aufsicht und Verbreitung sowie auf Gefahren für die demokratische Medienordnung. Der Verband appelliert an Fraktionen und Landesregierung, die Funktionsfähigkeit des Medienmarktes und die wirtschaftlichen Grundlagen der privaten Medienwirtschaft zu bewahren.",
       "score": 7
     },
     {
-      "source": "DWDL",
-      "title": "XL-Dschungelcamp startet erstmals schon am Donnerstag",
-      "link": "https://www.dwdl.de/nachrichten/108954/xldschungelcamp_startet_erstmals_schon_am_donnerstag/",
-      "summary": "RTL startet die 20. Staffel von \"Ich bin ein Star – Holt mich hier raus\" am 28. Januar 2027 erstmals an einem Donnerstag und realisiert damit die angekündigte Überlänge von 18 Tagen, wobei das Finale auf den Valentinstag fällt. Das bewährte Sendungskonzept bleibt bestehen: Sendestart um 20:15 Uhr, flankiert von \"Die Stunde danach\" mit Angela Finger-Erben und Olivia Jones sowie Stefan Raabs Dschungel-Fazit, während Sonja Zietlow, Jan Köppen und Dr. Bob ihre Rollen behalten. Das Teilnehmerfeld ist offiziell noch unbestätigt, kolportiert werden unter anderem das Ehepaar Thomas Helmer und Yasmina",
+      "source": "Horizont Medien",
+      "title": "AfD und BSW stimmen für Kündigung der Rundfunkverträge",
+      "link": "https://www.horizont.net/medien/afd-und-bsw-stimmen-fuer-kuendigung-der-rundfunkvertraege-676338",
+      "summary": "Der Landtag von Sachsen-Anhalt hat mit Stimmen von AfD und BSW einen Antrag zur Kündigung der Rundfunk- und Medienstaatsverträge verabschiedet, den die Landesregierung noch im laufenden Kalenderjahr umsetzen soll. Die AfD strebt dabei an, die bestehende Struktur von ARD, ZDF und Deutschlandradio durch einen deutlich verkleinerten „Grundfunk“ zu ersetzen, während eine Expertenkommission unter Beteiligung von Medien, Wissenschaft und Bürgern offene Fragen zu Strukturen und Finanzierung klären soll. Die Intendanten der öffentlich-rechtlichen Sender warnten zuvor vor dem Schritt und bezeichneten ihn als „falsches Signal für das gesamte de",
+      "score": 8
+    },
+    {
+      "source": "Horizont Medien",
+      "title": "Prime Video bringt die \"Schillerstraße\" zurück",
+      "link": "https://www.horizont.net/medien/prime-video-bringt-die-schillerstrasse-zurueck-675995",
+      "summary": "Amazon Prime Video reaktiviert die zwischen 2004 und 2011 bei Sat.1 ausgestrahlte Impro-Comedy „Schillerstraße“, die von Stefan Raabs Produktionsfirma Raab Entertainment neu produziert wird und 2027 beim Streamingdienst erscheinen soll. Das erfolgreiche Grundkonzept mit Live-Publikum, Sitcom-Kulisse und per Knopf im Ohr erteilten Spielanweisungen bleibt erhalten, während Besetzung und genauer Starttermin noch offen sind. Die Neuauflage markiert damit die Verlagerung eines etablierten TV-Comedy-Formats vom linearen Fernsehen zum Streaming.",
+      "score": 8
+    },
+    {
+      "source": "Horizont Medien",
+      "title": "Was passiert, wenn die AfD Rundfunkverträge kündigt? Die wichtigsten Fragen & Antworten",
+      "link": "https://www.horizont.net/medien/was-passiert-wenn-die-afd-rundfunkvertraege-kuendigt-die-wichtigsten-fragen-antworten-675966",
+      "summary": "Die als gesichert rechtsextremistisch eingestufte AfD in Sachsen-Anhalt plant mit Unterstützung des BSW die Kündigung von sieben Rundfunkstaatsverträgen zum Jahresende 2029, wofür beide Fraktionen zusammen über eine Mehrheit im Landtag verfügen. Ziel ist die Abschaffung des Rundfunkbeitrags sowie der Ersatz von ARD, ZDF und Deutschlandradio durch einen deutlich kleineren „Grundfunk“. Betroffen wären unter anderem der Medienstaatsvertrag, der MDR-Staatsvertrag sowie die Verträge zur Rundfunkbeitragspflicht und -finanzierung.",
+      "score": 7
+    },
+    {
+      "source": "kress",
+      "title": "Exklusiv: David Franz und Martina Summer führen Vogels WIN-Verlag",
+      "link": "https://kress.de/news/beitrag/157899-exklusiv-david-franz-und-martina-summer-fuehren-vogels-win-verlag-hanser-titel-kommen-dazu.html",
+      "summary": "Die Vogel Communications Group besetzt die Geschäftsführung ihrer Münchner Tochter WIN-Verlag zum 1. Januar 2027 mit David Franz und Martina Summer neu, die auf Matthias Bauer und Dennis Hirthammer folgen. Zeitgleich erweitert der WIN-Verlag sein Portfolio um sechs von Carl Hanser übernommene Industriefachmedien (u.a. Hanser Automotive, Kunststoffe, QZ), die ihr eigenständiges redaktionelles Profil behalten sollen. Beide Maßnahmen sind Teil der Wachstumsstrategie „Vogel 2030“ der Gruppe, die rund 920 Mitarbeiter beschäftigt und etwa 120 Millionen Euro umsetzt.",
       "score": 7
     },
     {
       "source": "meedia",
-      "title": "KI könnte den Wert redaktioneller Arbeit steigern Welche Geschäftsmodelle tragen den Journalismus im kommenden Jahrzehnt?",
-      "link": "https://meedia.de/news/beitrag/25659-journalismus-2035-ki-koennte-den-wert-redaktioneller-arbeit-steigern.html",
-      "summary": "Eine von der SIBE im Auftrag von RTL News erstellte Delphi-basierte Szenariostudie („Journalismus 2035\") skizziert vier Entwicklungsszenarien für die deutsche Medienbranche und kommt zum Schluss, dass der zunehmende KI-Einsatz die Bedeutung von Redaktionen als vertrauenswürdige Instanz sogar steigern könnte – insbesondere durch ihre Kompetenz, Informationen zu prüfen, einzuordnen und nach Relevanz zu gewichten. Auch die Grundlagen der Zahlungsbereitschaft für journalistische Angebote könnten sich dabei verschieben. Kritisch anzumerken ist, dass die Studie lediglich auf einer überschaubaren Anzahl von Experteninterviews basiert und ihre methodische Grundlage daher",
+      "title": "Mit den Stimmen von AfD und BSW Landtag bringt Kündigung der Medienstaatsverträge auf den Weg Es...",
+      "link": "https://meedia.de/news/beitrag/25676-landtag-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg.html",
+      "summary": "Der Landtag von Sachsen-Anhalt hat mit den Stimmen von AfD und BSW einen AfD-Antrag beschlossen, der die Landesregierung zur Kündigung der Rundfunkstaatsverträge zum 31. Dezember 2029 auffordert sowie die Einsetzung einer Expertenkommission vorsieht. Die formale Kündigung kann erst im kommenden Jahr beschlossen werden; der MDR hat bereits eine Klage angekündigt. Ziel der AfD ist die Abschaffung des bisherigen Rundfunkbeitragssystems, wobei die gesetzliche Pflicht zur Gewährleistung einer staatsfernen journalistischen Grundversorgung bestehen bleibt.",
+      "score": 8
+    },
+    {
+      "source": "meedia",
+      "title": "Kooperation Disney spielt Avengers-Content von TikTok aus TikTok und The Walt Disney Company...",
+      "link": "https://meedia.de/news/beitrag/25670-disney-spielt-avengers-content-von-tiktok-aus.html",
+      "summary": "Disney und TikTok starten diese Woche die globale Kooperation „TikTok on Disney+\", bei der kuratierte Kurzvideos ausgewählter Creator im neuen Bereich „Verts\" der mobilen Disney+-App sowie auf TikTok ausgespielt werden – zum Start mit Fokus auf den Film „Avengers: Doomsday\". Ergänzend ist ein gemeinsames „Disney Creator Ambassador Program\" geplant, das teilnehmenden Creatorn zusätzliche Sichtbarkeit, exklusive Events und berufliche Weiterentwicklung bietet. Die Partnerschaft verdeutlicht den anhaltenden Trend, Social-Media-Formate in Streaming-Angebote zu integrieren und so neue Zielgruppen zu erschließen.",
+      "score": 7
+    },
+    {
+      "source": "Guardian Media",
+      "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+      "link": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+      "summary": "Die britische Regierung plant eine universelle Haushaltsabgabe von £150 zur Finanzierung der BBC, die den bisherigen Rundfunkbeitrag für Millionen Haushalte reduzieren würde. Die BBC prüft derzeit, ob sie unter diesem neuen Modell finanziell besser gestellt wäre, wobei Generaldirektor Matt Brittin die Pläne grundsätzlich begrüßt.",
+      "score": 7
+    },
+    {
+      "source": "Guardian Media",
+      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+      "link": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+      "summary": "TNT Sports wird nach der Übernahme durch Paramount Skydance in der kommenden Saison weiterhin die Premier League und Prem Rugby im Vereinigten Königreich übertragen. Gleichzeitig deutet sich ein Wechsel der Champions-League-Rechte zum Streamingdienst Paramount+ an, was auf eine strategische Neuausrichtung des US-Konzerns im britischen Sportrechtemarkt hindeutet.",
+      "score": 9
+    },
+    {
+      "source": "Guardian Media",
+      "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
+      "link": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
+      "summary": "Kulturministerin Lisa Nandy warnt, dass die BBC ohne eine grundlegende Reform ihres Finanzierungsmodells in ihrer jetzigen Form „aufhören wird zu existieren\". Im Rahmen der geplanten Überarbeitung sollen künftig alle Haushalte im Vereinigten Königreich eine Gebühr von 150 £ zahlen. Zudem ist als Teil der umfassenden Umstrukturierung ein Umzug des BBC-Hauptsitzes aus London vorgesehen.",
+      "score": 7
+    },
+    {
+      "source": "Guardian Media",
+      "title": "The £150 question: winners and losers from the new model of BBC funding | Daniel Boffey",
+      "link": "https://www.theguardian.com/media/2026/dec/16/will-upsides-of-new-universal-bbc-tv-licence-fee-outweigh-downsides",
+      "summary": "Die britische Regierung unter Kulturministerin Lisa Nandy hat ein neues BBC-Finanzierungsmodell angekündigt, das eine universelle Abgabe von £150 vorsieht – £30 weniger als die bisherige Rundfunkgebühr. Während Millionen Haushalte dadurch sparen, kommt auf andere Haushalte eine erhebliche neue Zahlungsverpflichtung zu, was zu einer gemischten Bilanz aus Gewinnern und Verlierern führt.",
+      "score": 7
+    },
+    {
+      "source": "Guardian Media",
+      "title": "Amid the row over a £150 licence fee, know this: a viable BBC is essential to Britain. It’s a battle Labour must win | David Blunkett",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/16/150-pound-licence-fee-row-bbc-britain-labour",
+      "summary": "David Blunkett argumiert in diesem Guardian-Kommentar, dass eine funktionsfähige und finanziell tragfähige BBC für Großbritannien von zentraler Bedeutung sei. Angesichts der kontroversen Debatte um die reformierte Rundfunkgebühr von 150 Pfund stünden sowohl die Regierung als auch die BBC vor der schwierigen Aufgabe, dieses Modell der britischen Öffentlichkeit zu vermitteln. Blunkett betont dabei, dass die Bedeutung der BBC weit über ihr Fernseh- und iPlayer-Angebot hinausreiche, und bezeichnet dies als eine Auseinandersetzung, die Labour gewinnen müsse.",
       "score": 8
     },
     {
       "source": "Guardian Media",
-      "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
-      "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
-      "summary": "Andy Burnham plant im Rahmen eines neuen BBC-Finanzierungsmodells eine Senkung der Rundfunkgebühr für Millionen Haushalte sowie Ermäßigungen für einkommensschwächere Zuschauer. Im Gegenzug sollen künftig auch Streaming-Nutzer zur Kasse gebeten werden. Als Begründung nennt er das nationale Interesse an einer gesicherten Zukunft der BBC – von der Bekämpfung russischer Propaganda bis zur Förderung der Kreativbranche.",
-      "score": 8
+      "title": "BBC to be funded by £150 fee for all households",
+      "link": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
+      "summary": "Premierminister Andy Burnham plant die Einführung einer universellen Haushaltsabgabe von jährlich 150 £ zur Finanzierung der BBC, die die bisherige Rundfunkgebühr (TV licence fee) ersetzen soll. Die Reform würde die Kosten für Millionen Haushalte senken und das Finanzierungsmodell von einem gerätebasierten auf ein haushaltsbezogenes Modell umstellen.",
+      "score": 7
     },
     {
-      "source": "Guardian Media",
-      "title": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
-      "link": "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox",
-      "summary": "FIFA hat die US-Übertragungsrechte für die Männer- und Frauen-Weltmeisterschaften bis mindestens 2034 an Netflix vergeben, wodurch amerikanische Zuschauer künftig für den Zugang zu diesen Turnieren zahlen müssen. Kritiker argumentieren, dass dieser Schritt den Fußball zunehmend zu einem kostenpflichtigen Luxusprodukt macht und die freie Zugänglichkeit des Sports im US-Markt einschränkt.",
+      "source": "Deadline",
+      "title": "Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’",
+      "link": "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/",
+      "summary": "Emmy-nominierter Schauspieler Adam Scott (\"Severance\", \"Parks and Recreation\") wird in seinem Star-Wars-Debüt den Droiden Ratchet sprechen, den Sidekick von Ryan Goslings Hauptfigur Kade Auberon im kommenden Disney/Lucasfilm-Film \"Star Wars: Starfighter\". Der von Shawn Levy inszenierte Film spielt in einer völlig neuen Ära des Star-Wars-Universums und wartet mit einem hochkarätigen Ensemble auf, darunter Matt Smith, Mia Goth, Aaron Pierre und Amy Adams.",
       "score": 8
     },
     {
       "source": "Deadline",
-      "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
-      "link": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-      "summary": "Disney/Marvels „Avengers: Doomsday\" und Warner Bros/Legendarys „Dune: Part Three\" steuern auf ein kombiniertes weltweites Startwochenende von 1,1 Milliarden Dollar zu, gestützt durch bereits 612,5 Millionen Dollar an globalen Vorverkäufen. Allein „Doomsday\" verzeichnet mit 240 Millionen Dollar an nordamerikanischen Vorverkäufen einen neuen Allzeitrekord und wird weltweit (außer in Russland) auf einen Opening-Forecast von 850 bis 976 Millionen Dollar geschätzt.",
-      "score": 8
+      "title": "Focus Features Boards Aneesh Chaganty’s Next Film ‘Citizen’ With Himesh Patel, Adria Arjona And John Cho In Talks To Star; Proximity Media And Search Party Producing",
+      "link": "https://deadline.com/2026/12/citizen-himesh-patel-adria-arjona-john-cho-proximity-media-1237251234/",
+      "summary": "Focus Features hat sich mit Proximity Media (Ryan und Zinzi Coogler) und Search Party für den High-Stakes-Heist-Film „Citizen\" zusammengetan, bei dem Aneesh Chaganty Regie führt und gemeinsam mit Sev Ohanian das Drehbuch schrieb. In Verhandlungen für die Hauptrollen befinden sich Himesh Patel, Adria Arjona und John Cho. Das Projekt markiert die vierte Zusammenarbeit des Chaganty-Ohanian-Duos, das zuvor mit erfolgreichen Thrillern wie „Searching\", „Run\" und „Missing\" reüssierte.",
+      "score": 7
     },
     {
       "source": "Deadline",
-      "title": "‘Possible Love’: Read The Screenplay For Lee Chang-dong’s Drama That Turns The Camera On Class, Privilege And Human Desire",
-      "link": "https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/",
-      "summary": "Lee Chang-dongs Netflix-Drama „Possible Love“, co-geschrieben mit Oh Jung-mi, verwebt die Leben zweier Ehepaare aus gegensätzlichen sozialen Milieus und thematisiert Klasse, Privileg und menschliches Verlangen vor dem Hintergrund eines gewaltsam niedergeschlagenen Arbeiterstreiks. Der Film gewann den Grand-Jury-Preis in Venedig, steht auf der Oscar-Shortlist für den besten internationalen Film und wurde von den L.A. Film Critics zum besten Film des Jahres gekürt. Das Drehbuch erhielt bereits Auszeichnungen der L.A. Film Critics, des New York Film Critics Circle sowie bei den Gotham Awards.",
-      "score": 8
+      "title": "Soledad O’Brien Productions Announces Slate Of Short Docs Tackling Consent And Sexual Assault, ICE Watchers, and Right-Wing Extremists",
+      "link": "https://deadline.com/2026/12/soledad-obrien-productions-documentary-slate-announcement-1237252214/",
+      "summary": "Soledad O'Brien Productions kündigt nach einem erfolgreichen Jahr mit zwei Oscar-Nominierungen drei neue Kurzdokumentationen an, die sich mit gesellschaftlich brisanten Themen befassen: sexuelle Gewalt und Einwilligungsrecht (\"Letter to My Younger Self\"), ICE-Beobachter (\"My Brother's Camera\") sowie rechtsextreme Bewegungen (\"Testing Testing Sandi Bachom\"). Die Projekte setzen auf persönliche Erfahrungen und innovative Erzählformen – darunter animierte Dokumentarfilme – und werden von renommierten Filmemachern wie Keith Maitland, Jeffrey Christian und dem Oscar-nominierten David France umgesetzt.",
+      "score": 7
     },
     {
-      "source": "Deadline",
-      "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
-      "link": "https://deadline.com/2026/12/sam-brown-dustin-thomason-curiosity-media-lionsgate-1237250817/",
-      "summary": "Die Branchenveteranen Sam Brown (ehemals New Line Cinema und STX) und Dustin Thomason haben mit Curiosity Media ein neues Film- und TV-Finanzierungs- und Produktionsunternehmen gegründet, das auf konzeptgetriebene Unterhaltung bei disziplinierten Budgets setzt und einen First-Look-Deal für Kinofilme mit der Lionsgate Motion Picture Group abgeschlossen hat. Das Unternehmen verfügt bereits über eine diversifizierte Pipeline mit über 25 Projekten, darunter die abgedrehte Komödie „It's Only a Love Story\" mit Charlie Day, Jason Sudeikis und Alison Brie.",
+      "source": "Hollywood Reporter",
+      "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name  as “Part of Skydance’s $6B Cuts”",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/south-park-reverts-original-name-skydance-cuts-1236778575/",
+      "summary": "Die Serienschöpfer Trey Parker und Matt Stone haben die zur Staffel 29 eingeführte Umbenennung ihrer Animationsserie von „South Park“ in „South America“ – eine Parodie auf Trumps Umbenennungs-Dekrete – wieder rückgängig gemacht und dies satirisch mit Skydances geplanten Kostensenkungen begründet. Der Mutterkonzern Skydance strebt nach dem 111-Milliarden-Dollar-Erwerb von Warner Bros. Discovery jährliche Einsparungen von mindestens 6 Milliarden Dollar innerhalb von drei Jahren an, wobei Berichten zufolge bis zu 8.000 Stellen gestrichen werden könnten – eine Zahl, die Skydance jedoch bestreitet.",
       "score": 8
     },
     {
       "source": "Hollywood Reporter",
-      "title": "Some ‘60 Minutes’ Viewers Told Skydance They Stopped Watching Over “Trust” Concerns",
-      "link": "https://www.hollywoodreporter.com/business/business-news/cbs-news-research-bias-trust-concerns-60-minutes-1236777680/",
-      "summary": "Eine von Skydance durchgeführte Zuschauer-Analyse ergab, dass rund 9 Prozent der ehemaligen „60 Minutes“-Zuschauer das Programm nicht mehr verfolgen und dabei Bedenken hinsichtlich Vertrauen, Führung, Bias und Personalwechseln anführten. Hintergrund ist der Umbau von CBS News unter Bari Weiss, in dessen Zuge etablierte Korrespondenten wie Scott Pelley, Cecilia Vega und Sharyn Alfonsi durch neue Gesichter ersetzt wurden. Trotz der kritischen Rückmeldungen konnte die Sendung zugleich auch neue Zuschauer gewinnen, die zuvor nicht eingeschaltet hatten.",
+      "title": "Germany’s Far Right Moves to Dismantle Public Broadcasting System",
+      "link": "https://www.hollywoodreporter.com/news/politics-news/german-far-right-vote-move-dismantle-public-broadcasters-1236778171/",
+      "summary": "Die neue AfD-geführte Regierung in Sachsen-Anhalt hat einen ersten formalen Schritt zur Zerschlagung des öffentlich-rechtlichen Rundfunks eingeleitet: Das Landesparlament in Magdeburg stimmte mit 43 zu 39 Stimmen – unterstützt vom BSW – für einen Antrag zur Kündigung von sieben medienbezogenen Staatsverträgen, darunter jene zu ARD, ZDF, Deutschlandradio und MDR. Die geplante Kündigung soll Ende 2029 wirksam werden, erfordert jedoch eine weitere parlamentarische Entscheidung zur endgültigen Umsetzung. Hintergrund ist das AfD-Ziel, den monatlichen Rundfunkbeitrag von rund 20 Dollar abzuscha",
+      "score": 8
+    },
+    {
+      "source": "Hollywood Reporter",
+      "title": "‘Landman’ Season 3 Drops First Look Ahead of 2027 Return",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/landman-season-3-2027-first-look-1236778347/",
+      "summary": "Paramount+ hat die dritte Staffel der erfolgreichen Big-Oil-Serie „Landman“ mit Billy Bob Thornton für Anfang 2027 angekündigt und erste Bilder sowie ein über zweiminütiges Catch-up-Video veröffentlicht. Die Handlung folgt Tommy Norris beim Aufbau seiner eigenen Ölfirma CTT Oil Exploration and Cattle, wobei Geld und Gefahr mit dem fließenden Öl zunehmen. Die Produktion startete im Oktober in Fort Worth, Texas, mit zurückkehrenden Stars wie Demi Moore, Andy Garcia und Sam Elliott sowie Neuzugang Michael Kelly.",
+      "score": 7
+    },
+    {
+      "source": "Variety",
+      "title": "Connected TV Fills the Seats But the Last Click Gets the Credit",
+      "link": "https://variety.com/2026/biz/news/trade-desk-connected-tv-fills-seats-but-last-click-gets-credit-1236967904/",
+      "summary": "Connected TV zählt zu den am schnellsten wachsenden Werbekanälen – die IAB prognostiziert für 2026 ein Wachstum von 15,6 %, deutlich über dem Gesamtmarkt von 12,3 %. Dennoch bleibt CTV durch gängige Last-Click- und Last-Touch-Messmodelle, die Such- und Social-Plattformen sowie Walled Gardens bevorzugen, in seiner tatsächlichen Wirkung unterbewertet. Der Artikel plädiert für ein Umdenken bei der Messung von Werbeeffektivität, um den demand-generierenden Beitrag von TV über die gesamte Customer Journey hinweg angemessen zu würdigen.",
       "score": 7
     }
   ]
