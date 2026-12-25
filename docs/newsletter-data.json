@@ -1,77 +1,56 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "articles": [
         {
-          "source": "DWDL",
-          "title": "Strategische Optionen: DAZN spricht offenbar mit Disney",
-          "link": "https://www.dwdl.de/nachrichten/109077/strategische_optionen_dazn_spricht_offenbar_mit_disney/",
-          "summary": "Der Sport-Streamingdienst DAZN prüft laut einem Reuters-Bericht verschiedene strategische Optionen – darunter Verkauf, Börsengang, Fusion oder Partnerschaften –, wobei auch Gespräche mit Walt Disney im Raum stehen. Für Disney wäre eine Kooperation attraktiv, um das bestehende ESPN-Sportangebot um internationale Rechte wie Bundesliga und Champions League zu erweitern, während DAZN von Disneys Reichweite profitieren könnte. Konkrete Details oder der Stand möglicher Verhandlungen sind bislang offen; DAZN wollte die Marktspekulationen nicht kommentieren.",
-          "score": 8
-        },
-        {
-          "source": "kress",
-          "title": "Giovanni di Lorenzo und Jochen Wegner sehen „Signalwirkung“ für den Quellenschutz Rund 160 Stunden...",
-          "link": "https://kress.de/news/beitrag/157926-olg-beschluss-zu-house-of-block-giovanni-di-lorenzo-und-jochen-wegner-sehen-signalwirkung-fuer-den-quellenschutz.html",
-          "summary": "Das Hanseatische Oberlandesgericht hat die vom Landgericht Hamburg angeordnete Beschlagnahme von rund 160 Stunden Interviewmaterial zum Zeit-Podcast „House of Block\" für rechtswidrig erklärt und dem Widerspruch der Zeit vollumfänglich stattgegeben; das versiegelt übergebene Material wurde nicht angehört und muss nun gelöscht werden. Die Zeit-Chefredakteure Giovanni di Lorenzo und Jochen Wegner sowie der DJV werten die Entscheidung als wichtige Signalwirkung für Quellenschutz und Pressefreiheit, da das Gericht betont, dass allein die Presse über Zeitpunkt und Umfang der Veröffentlichung ihrer Recherchen entscheidet.",
+          "source": "Horizont Medien",
+          "title": "ZDF: So viele Zuschauer erreichte „Wetten, dass..?“ wirklich",
+          "link": "https://www.horizont.net/medien/zdf-so-viele-zuschauer-erreichte-wetten-dass-wirklich-679574",
+          "summary": "Die Neuauflage von „Wetten, dass..?“ mit Bill und Tom Kaulitz erreichte am 5. Dezember laut ZDF-Jahresquotenbilanz 10,695 Millionen Zuschauer und einen Marktanteil von 43,1 Prozent, womit sie die erfolgreichste Show des Jahres im deutschen Fernsehen war. Besonders stark fiel das Ergebnis bei den 14- bis 49-Jährigen mit 64,9 Prozent Marktanteil sowie am Austragungsort in Sachsen-Anhalt (57,5 Prozent) aus. Die endgültig gewichteten Daten lagen dabei über der vorläufigen Reichweite von 9,77 Millionen vom Morgen nach der Sendung.",
           "score": 7
         },
         {
           "source": "kress",
           "title": "Thomas Schäffer verlässt TV Plus, Jan Weber-Verlinden führt allein Die Madsack-Tochter TVN hat die...",
           "link": "https://kress.de/news/beitrag/157922-ein-jahr-nach-der-uebernahme-durch-tvn-thomas-schaeffer-verlaesst-tv-plus-jan-weber-verlinden-fuehrt-allein.html",
-          "summary": "Thomas Schäffer verlässt die Madsack-Tochter TV Plus zum Jahresende auf eigenen Wunsch, womit Jan Weber-Verlinden die Geschäftsführung der Hannoveraner Produktionsfirma ab 2027 allein übernimmt. Nach der TVN-Übernahme vor einem Jahr gilt die Integrationsphase damit als abgeschlossen; Schäffer soll ab Januar 2027 neue, nicht näher benannte Aufgaben wahrnehmen. Als zentrales Projekt steht die NDR-Produktion „Bingo! – Die Umweltlotterie“ im Fokus, deren Studiodesign zum 30. Sendejubiläum im kommenden Jahr umfassend erneuert werden soll.",
+          "summary": "Nach einem Jahr der Doppelspitze verlässt Thomas Schäffer die Madsack-Tochter TV Plus zum Jahresende auf eigenen Wunsch; die Geschäftsführung übernimmt künftig allein Jan Weber-Verlinden, ein fast 20-jähriger TVN-Führungskreis-Angehöriger. Laut TVN-CEO Markus Osthaus sei die Integrationsphase von TV Plus in die TVN Group damit erfolgreich abgeschlossen. Das Hauptprojekt „Bingo! – Die Umweltlotterie“ (NDR) feiert im kommenden Jahr sein 30-jähriges Jubiläum, zu dem das Studiodesign erneuert und eine Sonderausgabe geplant ist.",
           "score": 8
-        },
-        {
-          "source": "kress",
-          "title": "Die Zeit gewinnt Streit um ihre „House of Block“-Aufnahmen Mit einem Durchsuchungsbeschluss brachte...",
-          "link": "https://kress.de/news/beitrag/157920-schlappe-fuer-das-landgericht-die-zeit-gewinnt-streit-um-ihre-house-of-block-aufnahmen.html",
-          "summary": "Das Hanseatische Oberlandesgericht Hamburg erklärte die Durchsuchungsbeschlüsse gegen die Zeit-Redaktion und Journalistin Anne Kunze im Block-Prozess für rechtswidrig und ordnete die Löschung der beschlagnahmten Interview-Mitschnitte an. Die Richter stellten klar, dass die Aufzeichnungen aus dem Podcast \"House of Block\" einem umfassenden Beschlagnahmeverbot unterliegen, da ein entzogenes Zeugnisverweigerungsrecht nicht für Fremdmaterial von Quellen gilt. Die Entscheidung stärkt den Quellenschutz und die Pressefreiheit gegenüber strafrechtlichen Ermittlungsinteressen.",
-          "score": 7
         },
         {
           "source": "meedia",
-          "title": "de Lebenssituationen von Autofahrenden in den Mittelpunkt stellen und ihnen zur Seite stehen, ob beim Kauf, Leasing oder Verkauf eines Autos.",
-          "link": "https://meedia.de/news/beitrag/25713-darum-setzt-mobile-de-ganz-auf-tv-und-streaming.html",
-          "summary": "Mobile.de startet am 25. Dezember die neue Markenkampagne „Showroom of Life“, die Fahrzeuge als Teil persönlicher Lebensgeschichten inszeniert und dabei schwerpunktmäßig auf lineares und Connected TV sowie Social-Plattformen setzt. Ein 20-sekündiger Hero-Spot läuft in rund zehn TV-Sendern mit Fokus auf Privatsendern wie ProSieben, RTL und Sat.1, während die bei der vorangegangenen Alien-Kampagne noch genutzte Außenwerbung nicht mehr Teil des Mediamix ist.",
+          "title": "Landtag von Sachsen-Anhalt soll zustimmen Sieg­mund will Gesetz zur Kün­di­gung der...",
+          "link": "https://meedia.de/news/beitrag/25718-sieg-mund-will-gesetz-zur-kuen-di-gung-der-rund-funk-ver-traege-einbringen.html",
+          "summary": "Sachsen-Anhalts AfD-Ministerpräsident Ulrich Siegmund plant, Anfang 2027 ein Zustimmungsgesetz in den Landtag einzubringen, mit dem das Parlament die Kündigung der sieben Rundfunkstaatsverträge zum 31. Dezember 2029 rechtsverbindlich absegnen und so deren Anfechtbarkeit ausschließen soll. Das Vorhaben baut auf einem bereits gefassten Beschluss von AfD und BSW auf und nutzt die zuvor geänderte Landesverfassung, die eine parlamentarische Zustimmung bei Staatsvertragskündigungen vorschreibt. Eine aktuelle Forsa-Umfrage zeigt jedoch, dass selbst unter AfD-Anhängern nur eine Minderheit die komplette",
           "score": 7
         },
         {
-          "source": "Deadline",
-          "title": "HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland",
-          "link": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
-          "summary": "HBO Max hat die Streaming-Rechte für Großbritannien und Irland an David Gleesons Comedy-Drama „Once Upon a Time in a Cinema“ erworben, das ab dem 1. Januar auf der Plattform verfügbar sein wird. Der mit Colin Morgan und Calam Lynch besetzte Film, der in einem irischen Kleinstadtkino im Jahr 1984 spielt, feierte seine Premiere beim Dublin International Film Festival 2026 und gewann bereits Auszeichnungen wie den Preis für den besten Film bei den Filmtagen Oberschwaben. Myriad Pictures verantwortet den weltweiten Vertrieb und schloss den HBO-Deal ab.",
-          "score": 8
-        },
-        {
-          "source": "Deadline",
-          "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
-          "link": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
-          "summary": "„Frisco King“, die neueste Serie aus dem Taylor-Sheridan-Universum mit Samuel L. Jackson, erreichte in den ersten drei Tagen weltweit 4,8 Millionen Zuschauer und ist damit der zweiterfolgreichste US-Originalserienstart in der Geschichte von Paramount+ – nur übertroffen von „Dutton Ranch“. Der Erfolg krönt ein starkes Jahr für Sheridans Produktionen auf der Plattform, zu denen auch „The Madison“ und die dritte Staffel von „Lioness“ zählen. Die achtteilige erste Staffel startete am 18. Dezember mit einer Doppelfolge; die übrigen Episoden erscheinen wöchentlich freitags.",
-          "score": 9
-        },
-        {
-          "source": "Hollywood Reporter",
-          "title": "Netflix’s World Cup Deal Enters the Political Arena",
-          "link": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/",
-          "summary": "Netflix gerät nach dem Erwerb der exklusiven US-Übertragungsrechte für die Männer-Weltmeisterschaften 2030 und 2034 politisch unter Druck: Drei demokratische Abgeordnete fordern in einem Schreiben an die Co-CEOs Ted Sarandos und Greg Peters, mehr Spiele ohne Abonnement zugänglich zu machen, da das Turnier erstmals ausschließlich hinter einer Streaming-Paywall landet. Während Netflix und FIFA kostenlosen Zugang für Watch-Partys in Bars und Restaurants sowie ein frei verfügbares Spiel pro Spieltag bei der WM 2030 zugesagt haben, kritisiert insbesondere Fox Corp. den Wegfall der jahrzehntelangen Free-TV-Übertragung schar",
+          "source": "Variety",
+          "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+          "link": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+          "summary": "HBOs „Harry Potter\"-TV-Neuverfilmung ist zu Weihnachten mit den ersten beiden Episoden von „Harry Potter and the Philosopher's Stone\" auf HBO Max gestartet, wobei wöchentlich weitere Folgen sonntags erscheinen. Die Serie erweitert die bekannte Handlung um neue Szenen, darunter eine Rückblende auf die Ermordung von Harrys Eltern durch Voldemort in Godric's Hollow sowie vertiefte Einblicke in die Hintergründe von Harry, Ron und Hermine. Die zwei rund zweistündigen Auftaktfolgen decken etwa die erste Hälfte des Originalfilms ab.",
           "score": 8
         },
         {
           "source": "Variety",
-          "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
-          "link": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
-          "summary": "Indiens Kinomarkt verzeichnet mit einem Bruttoumsatz von 1,56 Milliarden Dollar (Januar bis November 2026, +24% gegenüber dem Vorjahr) ein Rekordjahr, das bereits vor den Dezember-Releases den bisherigen Jahresrekord übertrifft. Hollywood-Blockbuster wie „Avengers: Doomsday“ und „Dune: Part Three“ bescherten PVR Inox das stärkste Box-Office-Wochenende der Firmengeschichte mit 2,6 Millionen verkauften Tickets und rund 14,2 Millionen Dollar Umsatz. Multiplex-Führungskräfte von PVR Inox und Cinepolis India setzen angesichts wachsender Zuschauerzahlen und steigender Ticketpreise verstärkt auf das",
-          "score": 8
+          "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+          "link": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+          "summary": "„One-Punch Man\" Staffel 3 Teil 2 startet am 9. Januar zeitgleich mit der Japan-Premiere auf Crunchyroll, Disney+, Hulu und Netflix, wobei Viz Media eine territorial gestaffelte Streaming-Strategie verfolgt (u.a. Hulu für die USA, Disney+ für Kanada und Lateinamerika). Die synchronisierten Fassungen folgen ab dem 27. Februar, während die neuen Episoden den seit Staffel 2 laufenden Konflikt mit dem Antagonisten Garou abschließen. Zur japanischen Sprecherbesetzung kommen Hikasa Yoko (als Psychos) und Iwata Mitsuo (als President Ugly) hinzu.",
+          "score": 9
         },
         {
           "source": "Variety",
-          "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-          "link": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
-          "summary": "„Frisco King“, der von Taylor Sheridan produzierte und mit Samuel L. Jackson besetzte „Tulsa King“-Ableger, erreichte in den ersten drei Tagen weltweit 4,8 Millionen Zuschauer und wurde damit zum viertgrößten Original-Serienstart in der Geschichte von Paramount+. In den USA verzeichnete die Serie den zweitbesten Launch aller Zeiten, nur übertroffen von Sheridans „Dutton Ranch“. Der Erfolg reiht sich in eine Serie starker Quotenergebnisse für Sheridan im Jahr 2026 ein, darunter „The Madison“ und die dritte Staffel von „Lioness“.",
-          "score": 9
+          "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+          "link": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
+          "summary": "Variety-Kritikerin Alison Herman verabschiedet sich zum Finale der sechsten und letzten Staffel von „Emily in Paris\" und deutet Darren Stars Serie als Spiegel des Niedergangs des amerikanischen Traums – von Carrie Bradshaw über Liza Miller bis zu Emily, deren Traum darin besteht, Amerika zu verlassen. Die Netflix-Komödie wird dabei als unverhohlene, kapitalismusbejahende „Show unserer Zeit\" eingeordnet, wobei die Autorin Parallelen zu Stars früheren Werken wie „Sex and the City\" und „Younger\" zieht.",
+          "score": 7
+        },
+        {
+          "source": "Variety",
+          "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+          "link": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
+          "summary": "HBO Max hat seine in 130 Ländern verfügbare Streaming-Plattform mit einem „Harry Potter\"-Themen-Update versehen, das animierte Features wie fliegende Hogwarts-Briefe, einen Großen-Saal-Hintergrund im Profil-Picker sowie ein individualisiertes Logo umfasst – als Marketingmaßnahme vor dem Start der 200-Millionen-Dollar-Serienadaption. Ergänzend dazu ermöglicht die bereits in der Vorwoche eingeführte „Choose Your House\"-Funktion den Nutzern die Zuordnung zu einem der vier Hogwarts-Häuser inklusive personalisierter Content-Empfehlungen. Innerhalb einer Woche nutzten über 3,2 Millionen Abonnenten dieses Feature, wobei Gryff",
+          "score": 7
         }
       ]
     }
