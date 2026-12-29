@@ -1,42 +1,63 @@
 {
   "newsletters": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "articles": [
+        {
+          "source": "DWDL",
+          "title": "\"Maxton Hall\" legt zu, aber bleibt klar unter Vorjahreszahlen",
+          "link": "https://www.dwdl.de/zahlenzentrale/109110/maxton_hall_legt_zu_aber_bleibt_klar_unter_vorjahreszahlen/",
+          "summary": "Die dritte und finale Staffel von \"Maxton Hall\" steigerte ihre Nettoreichweite in KW 51 auf 1,461 Millionen, bleibt damit aber deutlich unter den Vorjahreswerten von Staffel 2 (2,024 Millionen) und war nicht einmal stärkste Prime-Video-Serie – diesen Platz behauptete erneut die Sitcom \"Two and a half Men\" mit über 1,5 Millionen. Staffel-Bestwerte erzielten zudem \"Temptation Island V.I.P.\" bei RTL+ (1,116 Millionen) sowie \"Das große Promi-Büßen\" bei Joyn (gut 600.000).",
+          "score": 8
+        },
+        {
+          "source": "Horizont Medien",
+          "title": "Neue Gesichter, letzte Folgen: Das bringt das TV-Jahr 2027",
+          "link": "https://www.horizont.net/medien/neue-gesichter-letzte-folgen-das-bringt-das-tv-jahr-2027-681817",
+          "summary": "RTL setzt 2027 auf Rekord-Staffeln bei Dschungelcamp (18 Live-Shows ab 28. Januar) und „Let's Dance\", während Formate wie „Unter Uns\" und „Ein Fall für zwei\" enden und „The Masked Singer\" pausiert. Zu den weiteren Branchenbewegungen zählen der Senderwechsel der Geissens von RTLzwei zu ProSiebenSat.1, eine neue Sat.1-Talkshow mit Paul Ronzheimer sowie die 22. Staffel von „Germany's Next Topmodel\".",
+          "score": 7
+        },
+        {
+          "source": "Horizont Medien",
+          "title": "Diese Hype-Serien gehen 2027 weiter",
+          "link": "https://www.horizont.net/medien/diese-hype-serien-gehen-2027-weiter-679455",
+          "summary": "Mehrere gehypte Streaming-Serien kehren 2027 zurück, darunter die zweite Staffel von „Heated Rivalry\" (HBO Max, erste Jahreshälfte 2027, inklusive bereits angekündigtem Spin-off-Kinofilm zu Weihnachten) sowie die fünfte Staffel von „Bridgerton\" (Netflix, Startdatum noch offen). Beide Produktionen setzen auf bereits abgeschlossene Dreharbeiten und literarische Vorlagen, was auf eine kontinuierliche Content-Pipeline der Streamingdienste im Romance- und Drama-Segment hinweist.",
+          "score": 9
+        },
         {
           "source": "kress",
           "title": "Thomas Schäffer verlässt TV Plus, Jan Weber-Verlinden führt allein Die Madsack-Tochter TVN hat die...",
           "link": "https://kress.de/news/beitrag/157922-ein-jahr-nach-der-uebernahme-durch-tvn-thomas-schaeffer-verlaesst-tv-plus-jan-weber-verlinden-fuehrt-allein.html",
-          "summary": "Thomas Schäffer verlässt zum Jahresende 2026 auf eigenen Wunsch die Geschäftsführung der Madsack-Tochter TV Plus, die er seit 2025 geleitet hatte; künftig führt Jan Weber-Verlinden das Hannoveraner Produktionsunternehmen allein. Nach erfolgreichem Abschluss der Integration in die TVN Group plant Weber-Verlinden zum 30. Jubiläum des wichtigsten Projekts „Bingo! – Die Umweltlotterie“ (NDR) eine umfassende Erneuerung des Studiodesigns sowie eine eigene Jubiläumssendung.",
+          "summary": "Die Hannoveraner Produktionsfirma TV Plus, seit einem Jahr Teil der TVN Group (Madsack Mediengruppe), wird künftig allein von Jan Weber-Verlinden geführt, nachdem Co-Geschäftsführer Thomas Schäffer das Unternehmen zum Jahresende auf eigenen Wunsch verlässt und ab Januar 2027 neue Aufgaben übernimmt. Mit dem Führungswechsel gilt die Integration in die TVN-Gruppe laut CEO Markus Osthaus als abgeschlossen. Für das wichtigste Projekt der Firma, die NDR-Spielshow „Bingo! – Die Umweltlotterie“, ist anlässlich des 30. Jubiläums im kommenden Jahr eine umfassende Erneuerung des Studiodesigns sow",
           "score": 7
         },
         {
           "source": "Deadline",
-          "title": "‘Rose’: Read The Screenplay That Transforms Sandra Hüller Into A 17th Century Soldier Defying Gender Conventions",
-          "link": "https://deadline.com/2026/12/rose-script-read-the-screenplay-sandra-huller-movie-1237258881/",
-          "summary": "Der Schwarz-Weiß-Historienfilm „Rose\" von Regisseur Markus Schleinzer zeigt Sandra Hüller als Frau, die im 17. Jahrhundert eine männliche Identität annimmt – eine Rolle, für die Hüller bei der Berlinale den Silbernen Bären als beste Hauptdarstellerin gewann. Das Drehbuch basiert auf Schleinzers umfangreicher Recherche zu hunderten historischer Frauen, die aus unterschiedlichen Gründen als Männer auftraten, folgt dabei jedoch keiner einzelnen Biografie. Der Film wurde als Österreichs offizieller Beitrag für den Auslands-Oscar ausgewählt und brachte Hüller weitere Nominierungen bei Golden Globes, Critics Choice und den European Film Awards ein.",
+          "title": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
+          "link": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
+          "summary": "Senator Adam Schiff (D-CA) setzt sich weiterhin für einen bundesweiten Steueranreiz für Film- und TV-Produktionen ein, nachdem die Gesetzgebung in der Lame-Duck-Phase des Kongresses nicht in die Jahresendpakete aufgenommen werden konnte. Mit einem Zitat aus „The Princess Bride“ betonte er seine Entschlossenheit, das Vorhaben 2027 im neuen Kongress voranzutreiben – geplant ist ein föderaler Steuerkredit von 20 % (für bestimmte Projekte bis zu 30 %), um die Auslagerung von Produktionen in Länder mit starken Anreizen wie Großbritannien, Irland, Ungarn und Malta einzudämmen. Unterstützt wird das Vorhaben von prominenten Befür",
           "score": 7
         },
         {
           "source": "Deadline",
-          "title": "Media M&A’s Next Puzzle: In 2027, All Eyes Will Be On Netflix And Comcast",
-          "link": "https://deadline.com/2026/12/media-mergers-2027-netflix-comcast-nbcuniversal-1237253505/",
-          "summary": "Die M&A-Aktivität im Mediensektor wird 2027 maßgeblich durch Comcasts zweite geplante NBCUniversal-Abspaltung geprägt, die Spekulationen über eine mögliche Netflix-Übernahme von NBCU sowie eine Comcast-Charter-Fusion befeuert. Nach milliardenschweren Deals 2026 (u.a. Skydance-Warner Bros. Discovery für 110 Mrd. USD, Charter-Cox, Fox-Roku) liegt der Fokus zunehmend auf IP, Creators, Live-Events und Sport, wobei auch Lionsgate und ein potenzieller TKO-Formel-1-Deal im Gespräch sind. Das wirtschaftliche Umfeld bleibt gemischt: Profitables Streaming und ein erholter Kinomarkt steh",
-          "score": 10
-        },
-        {
-          "source": "Deadline",
-          "title": "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
-          "link": "https://deadline.com/2026/12/uk-tv-dramas-2027-1237233959/",
-          "summary": "Deadline gibt einen Ausblick auf zehn hochkarätige UK-Dramen für 2027, darunter neue Netflix-Projekte von \"The Crown\"-Schöpfer Peter Morgan, das BBC-Reboot von \"Doctor Foster\" sowie Prime Videos nächste YA-/BookTok-Adaption \"Boys of Tommen\". Besonders hervorgehoben wird Channel 4s \"Army of Shadows\" von \"Day of the Jackal\"-Showrunner Ronan Bennett, das Joseph Kessels Roman in ein dystopisches, autoritäres Nahzukunfts-Großbritannien verlegt und mit einem Starensemble (u.a. Susan Sarandon, Olivia Colman, Kit Harington) als potenzieller Award-Kandidat gilt.",
-          "score": 8
+          "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+          "link": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
+          "summary": "Die TV-Serie „Harry Potter and the Philosopher's Stone\" erzielte mit 46,8 Millionen plattformübergreifenden Zuschauern weltweit in den ersten drei Tagen die bislang erfolgreichste Serienpremiere in der Geschichte von HBO und HBO Max und übertraf damit den bisherigen Rekordhalter „House of the Dragon\" (28,8 Millionen, 2022) deutlich. Skydance-CEO David Ellison würdigte den Erfolg öffentlich auf X und dankte sowohl den HBO-Teams als auch Autorin J.K. Rowling. Der Erfolg fällt in eine strategisch bedeutsame Phase, da die Premiere knapp drei Monate nach der formellen Fusion von Paramount und Warner Bros Discovery unter dem Dach von Skydance erfol",
+          "score": 7
         },
         {
           "source": "Hollywood Reporter",
-          "title": "Paramount and Warner Bros. Archivists Are In Limbo",
-          "link": "https://www.hollywoodreporter.com/business/business-news/paramount-warner-bros-archivists-skydance-era-1236780088/",
-          "summary": "Skydance, nun Eigentümer von Warner Bros. und Paramount, plant im neuen Jahr umfangreiche Stellenstreichungen, von denen auch die Archivabteilungen beider Studios betroffen sind, die eine der bedeutendsten Sammlungen der Hollywood-Geschichte verwalten. Durch Abfindungsangebote und drohende Kündigungen droht der Verlust essenziellen institutionellen Wissens über Filmbestände, Requisiten und Produktionsdetails, was die langfristige Bewahrung dieses kulturellen Erbes gefährdet.",
+          "title": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
+          "link": "https://www.hollywoodreporter.com/business/business-news/sen-adam-schiff-federal-film-tv-tax-credit-push-continue-1236786518/",
+          "summary": "Senator Adam Schiff (D-CA) kündigte an, seinen Vorstoß für einen bundesweiten Steueranreiz für Film- und TV-Produktionen (Motion Picture, Television, and Entertainment Revitalization Act) im Januar 2027 fortzusetzen, nachdem die Gesetzesvorlage 2026 im Kongress gescheitert war. Schiff will neue Kongressmitglieder gewinnen und baut auf überparteiliche Unterstützung – darunter Präsident Trump sowie republikanische und demokratische Abgeordnete. Die Idee einer föderalen Produktionsförderung gewann 2025 an Bedeutung, als Trump zunächst Zölle auf im Ausland produzierte Projekte androhte, bevor sich der Fokus auf einen Anreiz-basierten Ansatz („Carrot appro",
           "score": 8
+        },
+        {
+          "source": "Variety",
+          "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+          "link": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
+          "summary": "Senator Adam Schiff kündigte an, den im September 2026 eingebrachten \"Motion Picture, Television and Entertainment Revitalization Act\" im Jahr 2027 erneut vorzulegen, nachdem die Gesetzgebung in den Jahresabschlusspaketen 2026 nicht berücksichtigt wurde. Der Gesetzentwurf sieht eine Steuergutschrift von 20-30 % auf inländische Arbeitskosten für Film- und TV-Produktionen vor, um Jobs zurückzugewinnen, die aufgrund großzügiger Subventionen an Standorte wie London und Toronto abgewandert sind. Eine mögliche Aufnahme in ein Haushaltspaket im März 2027 wird angestrebt, wobei die Priorisierung durch die demokratische Führung noch ungewiss ist.",
+          "score": 7
         }
       ]
     }
