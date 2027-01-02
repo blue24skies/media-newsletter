@@ -1,55 +1,48 @@
 {
   "newsletters": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "articles": [
         {
-          "source": "Horizont Medien",
-          "title": "ZDF denkt über Fortsetzung von „Wetten, dass..?“ nach",
-          "link": "https://www.horizont.net/medien/zdf-denkt-ueber-fortsetzung-von-wetten-dass-nach-681245",
-          "summary": "Nach dem Quotenerfolg der jüngsten „Wetten, dass..?“-Ausgabe mit den Kaulitz-Brüdern als Moderatoren-Duo – knapp zehn Millionen TV-Zuschauer und insgesamt 18,5 Millionen erreichte Menschen – erwägt ZDF-Intendant Norbert Himmler eine Fortsetzung des Showklassikers im kommenden Jahr. Besonders positiv wertet das ZDF, dass 60 Prozent gemeinschaftlich schauten und 600.000 sonst seltene ZDF-Nutzer erreicht wurden, was den Event-Charakter der Sendung unterstreicht.",
-          "score": 7
-        },
-        {
-          "source": "kress",
-          "title": "Thomas Schäffer verlässt TV Plus, Jan Weber-Verlinden führt allein Die Madsack-Tochter TVN hat die...",
-          "link": "https://kress.de/news/beitrag/157922-ein-jahr-nach-der-uebernahme-durch-tvn-thomas-schaeffer-verlaesst-tv-plus-jan-weber-verlinden-fuehrt-allein.html",
-          "summary": "Ein Jahr nach der Übernahme durch die Madsack-Tochter TVN verlässt Thomas Schäffer die Hannoveraner Produktionsfirma TV Plus zum Jahresende auf eigenen Wunsch, womit Jan Weber-Verlinden die Geschäftsführung künftig allein übernimmt. Schäffer, seit 2025 Geschäftsführer, wechselt ab Januar 2027 in nicht näher benannte neue Aufgaben, nachdem die Integration in die TVN Group abgeschlossen wurde. Für das wichtigste Projekt „Bingo! – Die Umweltlotterie“ (NDR), das 2027 sein 30-jähriges Jubiläum feiert, ist eine umfassende Erneuerung des Studiodesigns sowie eine Jubiläumssendung geplant.",
-          "score": 7
-        },
-        {
           "source": "Guardian Media",
-          "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
-          "summary": "Das traditionsreiche US-Nachrichtenmagazin „60 Minutes\" verzeichnet einen Zuschauerrückgang von 13 % im Jahresvergleich – über eine Million Zuschauer weniger –, was laut Kolumnistin Margaret Sullivan auf ein turbulentes Jahr und einen damit verbundenen Vertrauensverlust zurückzuführen ist. Für eine echte Erholung des Formats sowie von CBS News insgesamt müsste die Führungsebene des Senders die zugrundeliegenden Probleme aufarbeiten.",
+          "title": "New Traitors contestants include professional poker player and wrestler",
+          "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+          "summary": "Die fünfte Staffel der erfolgreichen BBC-Show „The Traitors\" startet mit 23 Teilnehmern, darunter ein professioneller Pokerspieler, ein ehemaliger RAF-Pilot und ein Amateur-Wrestler. Die BBC gab das vielfältige Teilnehmerfeld nur wenige Stunden vor dem Staffelauftakt bekannt.",
           "score": 7
         },
         {
           "source": "Deadline",
-          "title": "European Film & TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right",
-          "link": "https://deadline.com/2027/01/european-film-tv-biz-2027-elections-1237260054/",
-          "summary": "2027 wird für die europäische Film- und TV-Branche zum entscheidenden Wahljahr mit nationalen Wahlen in sieben Ländern, wobei besonders die französische Präsidentschaftswahl im Fokus steht, bei der die rechtsextreme Kandidatin Marine Le Pen laut Umfragen Amtsinhaber Macron ablösen könnte. Der europaweite Aufstieg rechter Parteien – etwa Vox in Spanien und die AfD in Deutschland – birgt weitreichende Folgen für Finanzierung, Medienpolitik und Meinungsfreiheit im Sektor. Als warnendes Beispiel gilt Sachsen-Anhalt, wo die AfD bereits die Abschaffung des Regionalsenders MDR wegen angeblicher politischer Voreingenommenheit vorantreibt.",
-          "score": 10
-        },
-        {
-          "source": "Deadline",
-          "title": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble",
-          "link": "https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/",
-          "summary": "Der Medienaktienmarkt 2026 war geprägt von einer Rotation weg von KI-Titeln hin zu traditionellen Werten, wovon besonders Kino- und Live-Event-Aktien (AMC, Cinemark, Live Nation, Sphere) sowie Disney (+17% im Gesamtjahr, +38% im zweiten Halbjahr) profitierten. Zu den größten Verlierern zählten Skydance (-40%) und Netflix (-34%), wobei das aus der Paramount-Warner-Bros-Discovery-Fusion hervorgegangene Skydance unter David Ellison Schwierigkeiten hatte, die Wall Street von seiner Wachstumsstory zu überzeugen. M&A-Fantasie und solides Wachstum trieben zudem Lionsgate Studios, Starz und Liberty Media nach oben",
+          "title": "2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B",
+          "link": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+          "summary": "Das nordamerikanische Box Office schließt 2026 mit 10,6 Milliarden US-Dollar (+17 %) ab – das beste Jahr seit 2019 und möglicherweise das achtbeste Ergebnis aller Zeiten, deutlich über den erwarteten 9 Milliarden. Disney führte die Studios mit 2,42 Milliarden US-Dollar an (trotz –3 %), gefolgt von Universal (2 Mrd.) und Sony (1,55 Mrd., +153 %), während Amazon MGM (+454 %), Lionsgate (+163 %) und Sony die stärksten Zuwächse verzeichneten. Zu den umsatzstärksten Titeln zählten „Avengers: Doomsday“ (713,8 Mio. Gesamteinspiel) sowie die Neustarts „Jumanji: Open World“",
           "score": 8
         },
         {
-          "source": "Hollywood Reporter",
-          "title": "TV Premiere Dates 2027: The Complete Guide",
-          "link": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
-          "summary": "Der Hollywood Reporter veröffentlicht einen fortlaufend aktualisierten Kalender mit den TV-Premieren-Terminen für 2027 über alle Plattformen hinweg – von Streamingdiensten über Broadcast bis Cable. Die Übersicht umfasst sowohl scriptierte als auch unscriptierte Formate, neue und zurückkehrende Serien sowie Specials, und dient Branchenfachleuten als zentrale Referenz zur Programmplanung und -beobachtung.",
+          "source": "Deadline",
+          "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+          "link": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
+          "summary": "Deadline veröffentlicht seine jährlich aktualisierte Übersicht der TV-Premierentermine für 2027, die hunderte Serien aus den Bereichen Broadcast, Cable und Streaming umfasst – darunter Neustarts, Staffelpremieren und zurückkehrende Formate. Die Liste enthält sowohl bestätigte Termine (u.a. \"Will Trent\" Staffel 5, \"The Rookie\" Staffel 9 bei ABC) als auch zahlreiche noch mit TBA gekennzeichnete Einträge, schließt jedoch Filme und Specials aus.",
           "score": 9
         },
         {
           "source": "Hollywood Reporter",
-          "title": "Netflix’s New Releases Coming in January 2027",
-          "link": "https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/",
-          "summary": "Netflix veröffentlicht im Januar 2027 mehrere hochkarätige Eigenproduktionen, darunter die britische Krimiserie „The Twin\" mit Jamie Dornan in einer Doppelrolle sowie Danny Boyles Drama „Ink\" über Rupert Murdochs Aufstieg zum Boulevard-König der Fleet Street. Zum Lineup zählen außerdem eine neue Staffel von „3 Body Problem\", der Heist-Film „The Take\" mit Denzel Washington und Robert Pattinson, neue Folgen von „Ginny & Georgia\" sowie das lang erwartete Anime-Kapitel von „Blue Eye Samurai\". Die Meldung erscheint vor dem Hintergrund eines um 33 Prozent gefallenen Netflix-Aktienkurses, während der Streamingdienst seine",
+          "title": "Predicting Hollywood in 2027",
+          "link": "https://www.hollywoodreporter.com/business/business-news/predicting-hollywood-insiders-2027-1236787884/",
+          "summary": "The Hollywood Reporter präsentiert Prognosen seiner Redaktion für die Entwicklung der Unterhaltungsindustrie im Jahr 2027, basierend auf aktuellen Brancheneinblicken und Trends. Zentrale Vorhersage ist die zunehmende Differenzierung zwischen reinen YouTubern und professionellen Filmemachern, die ihre Inhalte auf YouTube veröffentlichen – ein Trend, der durch die Erfolge von Horrorproduktionen wie \"Obsession\" und \"Backrooms\" ausgelöst wurde und dazu führte, dass Online-Creator lukrative Regieverträge und etablierte Horror-IPs erhielten.",
+          "score": 8
+        },
+        {
+          "source": "Variety",
+          "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+          "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+          "summary": "Der britische und irische Kinomarkt erreichte 2026 mit 1,78 Milliarden Dollar (1,33 Milliarden Pfund) ein Plus von 24 % gegenüber dem Vorjahr und das viertbeste Jahresergebnis aller Zeiten – angeführt von „Spider-Man: Brand New Day“ (134,6 Mio. Dollar), „The Odyssey“ und „Avengers: Doomsday“. Die zehn umsatzstärksten Filme erzielten zusammen 721 Millionen Dollar, ein Anstieg von 53 % gegenüber den Top 10 von 2025, wobei sich das Ranking durch noch laufende Titel wie „Dune: Part Three“ voraussichtlich weiter verschieben wird.",
+          "score": 8
+        },
+        {
+          "source": "Variety",
+          "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+          "link": "https://variety.com/lists/best-movies-streaming-january-2027/",
+          "summary": "Variety listet die 20 besten Streaming-Neuzugänge im Januar 2027 auf, angeführt von zwei Robert-Pattinson-Titeln: dem A24-Drama „Primetime“ (HBO Max, 65 Mio. $ Einspielergebnis) und dem Netflix-Thriller „The Take“ mit Denzel Washington. Hulu bringt zudem mehrere Neon-Titel aus 2026 ins Streaming, darunter den Cannes-Gewinner und Oscar-Anwärter „Fjord“, während Netflix und Amazon Prime Video mit neuen Rom-Coms (u. a. Millie Bobby Browns Genre-Debüt) aufwarten.",
           "score": 8
         }
       ]
